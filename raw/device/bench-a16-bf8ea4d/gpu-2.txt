@@ -1,0 +1,7 @@
+gpu 42 390000 util 42 0 58
+gpu 42 390000 util 0 0 100
+gpu 42 390000 util 11 0 89
+gpu 42 390000 util 0 0 100
+gpu 42 390000 util 0 0 100
+gpu 42 390000 util 0 0 100
+gpu 42 390000 util 0 0 100

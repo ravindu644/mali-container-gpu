@@ -1,0 +1,11 @@
+# Builds, vendor libraries and kernel logs stay out: see "What this repository holds" in README.md.
+*.ko
+*.so
+*.so.*
+*.tar.gz
+*.zip
+*.img
+last_kmsg*
+raw/repos/
+raw/pages/
+raw/*/x/

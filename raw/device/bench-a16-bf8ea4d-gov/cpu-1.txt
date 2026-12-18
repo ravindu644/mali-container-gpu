@@ -1,0 +1,6 @@
+26942 63.3 kwin_wayland
+31470 50.0 android.hardware.graphics.composer@3.1-service
+31475 40.0 surfaceflinger
+27224 30.0 plasmashell
+27514  0.0 dolphin
+26941  0.0 kwin_wayland_wrapper

@@ -1,0 +1,4 @@
+mode=dmabuf before: sf=13831 crashing='' kbase=8BFA3AAB886FDEBE307A314 dri=card0 card1 renderD128 
+screen 1401:       1 mtk_mm       4 mtk_mm-uncached       8 system 
+copied=0
+after: sf=13831 crashing=''

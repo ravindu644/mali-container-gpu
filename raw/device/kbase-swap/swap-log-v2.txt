@@ -1,0 +1,6 @@
+before: refcount=29 src=A73A36CAC5A6DA2CB172CB0 crashing='' sf=938 ss=1595
+stopped: refcount=0 src=A73A36CAC5A6DA2CB172CB0 crashing='' sf= ss=
+rmmod rc=0
+insmod patched rc=0
+swapped: refcount=0 src=8BFA3AAB886FDEBE307A314 crashing='' sf= ss=
+started: refcount=21 src=8BFA3AAB886FDEBE307A314 crashing='' sf=13831 ss=14106

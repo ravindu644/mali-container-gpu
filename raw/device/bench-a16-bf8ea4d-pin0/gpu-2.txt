@@ -1,0 +1,6 @@
+gpu 0 1072000 util 0 0 100
+gpu 0 1072000 util 41 0 59
+gpu 0 1072000 util 0 0 100
+gpu 0 1072000 util 41 0 59
+gpu 0 1072000 util 0 0 100
+gpu 0 1072000 util 0 0 100

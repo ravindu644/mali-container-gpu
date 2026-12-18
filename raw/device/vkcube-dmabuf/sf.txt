@@ -1,0 +1,1934 @@
+Build configuration:mDfsValue: 0.000000
+ [sf PRESENT_TIME_OFFSET=0 FORCE_HWC_FOR_RBG_TO_YUV=1 MAX_VIRT_DISPLAY_DIM=0 RUNNING_WITHOUT_SYNC_FRAMEWORK=0 NUM_FRAMEBUFFER_SURFACE_BUFFERS=4]
+
+Fri Dec 18 23:38:40 2026
+
+Display identification data:
+Display 4627039422300187648 (HWC display 0): port=0 pnpId=MTK displayName="MTKDEV"
+
+Wide-Color information:
+Device supports wide color: 0
+DisplayColorSetting: Managed
+Display 4627039422300187648 color modes:
+    ColorMode::NATIVE (0)
+    Current color mode: ColorMode::NATIVE (0)
+
+HDR events for display 4627039422300187648
+186856915394: numHdrLayers(0), size(0x0), flags(0), desiredRatio(0.00)
+
+Sync configuration: [using: EGL_ANDROID_native_fence_sync EGL_KHR_wait_sync]
+
+Scheduler:
+Features
+    PresentFences=true
+    KernelIdleTimer=false
+    ContentDetection=false
+
+Policy
+    pacesetterDisplayId=4627039422300187648
+    layerHistory={size=118, active=2}
+	GameFrameRateOverrides=
+		(uid, gameModeOverride, gameDefaultOverride)=
+    touchTimer=3000.000 ms
+    displayPowerTimer=nullopt
+    touchControlTimer=3000.000 ms
+    boostTimer=4000.000 ms
+    HRR=false
+
+FrameRateOverrides=none
+
+           app phase:      1033333 ns	         SF phase:     -3988889 ns
+           app duration:  17200000 ns	         SF duration:  15100000 ns
+     early app phase:      1033333 ns	   early SF phase:     -3988889 ns
+     early app duration:  17200000 ns	   early SF duration:  15100000 ns
+  GL early app phase:      1033333 ns	GL early SF phase:     -3988889 ns
+  GL early app duration:  17200000 ns	GL early SF duration:  15100000 ns
+       HWC min duration:  23000000 ns
+
+  MTKDuration:   current type: 1
+  Decouple mode switch: true     Using decouple mode: true
+  Decouple app phase:     -3155556 ns	Decouple SF phase:     -5377778 ns
+  Decouple app duration:  20000000 ns	Decouple SF duration:  27600000 ns
+  Override mode switch: false     Using Override mode: false
+  Override app phase:            0 ns	Override SF phase:            0 ns
+  Override app duration:         0 ns	Override SF duration:         0 ns
+  ExtraVsyncSupported=no
+
+  DispMML[0]: dispId=0, mode=true
+
+
+ScreenOff: 0d00:00:05.530
+90.00 Hz: 0d00:31:10.102
+60.00 Hz: 0d00:00:02.149
+
+Frame Targeting
+    Pacesetter Display 4627039422300187648
+        Total missed frame count: 5
+        HWC missed frame count: 4
+        GPU missed frame count: 1
+        HWC frame count: 14134
+        GPU frame count: 1490
+
+
+
+debugDisplayModeSetByBackdoor=false
+
+         present offset:         0 ns	        VSYNC period:  11111111 ns
+
+VRRInfo history:
+[4627039422300187648] 23:20:04.018 ID=1 ini Default=1 {physical=[60.00 Hz, 60.00 Hz], render=[60.00 Hz, 60.00 Hz]} HFR=0 Touch=1 Idle=0
+[4627039422300187648] 23:20:06.176 ID=0 ini Default=0 {physical=[90.00 Hz, 90.00 Hz], render=[90.00 Hz, 90.00 Hz]} HFR=0 Touch=1 Idle=0
+
+app: state=VSync VSyncState={displayId=4627039422300187648, count=23947}
+mWorkDuration=20.00 mReadyDuration=27.60 last vsync time 40.05ms relative to now
+  pending events (count=0):
+  connections (count=56):
+    Connection{0xb400007e26e25240, VSyncRequest::None}
+    Connection{0xb400007e05558a80, VSyncRequest::None}
+    Connection{0xb400007df14daa80, VSyncRequest::None}
+    Connection{0xb400007df1725bc0, VSyncRequest::None}
+    Connection{0xb400007df1726700, VSyncRequest::None}
+    Connection{0xb400007df17267c0, VSyncRequest::None}
+    Connection{0xb400007df17261c0, VSyncRequest::None}
+    Connection{0xb400007df1726400, VSyncRequest::None}
+    Connection{0xb400007def34d780, VSyncRequest::None}
+    Connection{0xb400007def34dd80, VSyncRequest::None}
+    Connection{0xb400007e05741580, VSyncRequest::None}
+    Connection{0xb400007e05741f40, VSyncRequest::None}
+    Connection{0xb400007e25223140, VSyncRequest::None}
+    Connection{0xb400007df1725500, VSyncRequest::None}
+    Connection{0xb400007e25223500, VSyncRequest::None}
+    Connection{0xb400007df10a3380, VSyncRequest::None}
+    Connection{0xb400007e252235c0, VSyncRequest::None}
+    Connection{0xb400007df10a3ec0, VSyncRequest::None}
+    Connection{0xb400007e25223e00, VSyncRequest::None}
+    Connection{0xb400007e25223ec0, VSyncRequest::None}
+    Connection{0xb400007df10a4340, VSyncRequest::None}
+    Connection{0xb400007e05558d80, VSyncRequest::None}
+    Connection{0xb400007e058a8040, VSyncRequest::None}
+    Connection{0xb400007e058a81c0, VSyncRequest::None}
+    Connection{0xb400007e25223800, VSyncRequest::None}
+    Connection{0xb400007def34d300, VSyncRequest::None}
+    Connection{0xb400007def34d180, VSyncRequest::None}
+    Connection{0xb400007df110f080, VSyncRequest::None}
+    Connection{0xb400007e25223bc0, VSyncRequest::None}
+    Connection{0xb400007e25223f80, VSyncRequest::None}
+    Connection{0xb400007e058a6000, VSyncRequest::None}
+    Connection{0xb400007e25222cc0, VSyncRequest::None}
+    Connection{0xb400007e25223440, VSyncRequest::None}
+    Connection{0xb400007e25224100, VSyncRequest::None}
+    Connection{0xb400007e25223740, VSyncRequest::None}
+    Connection{0xb400007e25223d40, VSyncRequest::None}
+    Connection{0xb400007df10a3500, VSyncRequest::None}
+    Connection{0xb400007def34e080, VSyncRequest::None}
+    Connection{0xb400007e05ef93c0, VSyncRequest::None}
+    Connection{0xb400007e25224700, VSyncRequest::None}
+    Connection{0xb400007e25224a00, VSyncRequest::None}
+    Connection{0xb400007e25224ac0, VSyncRequest::None}
+    Connection{0xb400007def3b7480, VSyncRequest::None}
+    Connection{0xb400007df10a3080, VSyncRequest::None}
+    Connection{0xb400007e25223080, VSyncRequest::None}
+    Connection{0xb400007df110ec00, VSyncRequest::None}
+    Connection{0xb400007df110e780, VSyncRequest::None}
+    Connection{0xb400007def34e740, VSyncRequest::None}
+    Connection{0xb400007e25223380, VSyncRequest::None}
+    Connection{0xb400007df110f2c0, VSyncRequest::None}
+    Connection{0xb400007e25224040, VSyncRequest::None}
+    Connection{0xb400007e25224dc0, VSyncRequest::None}
+    Connection{0xb400007e253e5c00, VSyncRequest::None}
+    Connection{0xb400007e25224640, VSyncRequest::None}
+    Connection{0xb400007e058a6240, VSyncRequest::None}
+    Connection{0xb400007e252232c0, VSyncRequest::Single}
+
+VsyncSchedule for pacesetter 4627039422300187648:
+hwVsyncState=Disabled
+pendingHwVsyncState=Disabled
+
+VsyncController:
+VsyncReactor in use
+Has 3 unfired fences
+mInternalIgnoreFences=0 mExternalIgnoreFences=0
+mMoreSamplesNeeded=0 mPeriodConfirmationInProgress=0
+mModePtrTransitioningTo=nullptr
+No Last HW vsync
+VSyncTracker:
+	mDisplayModePtr={id=0, hwcId=0, resolution=1080x2340, vsyncRate=90.00 Hz, dpi=391.89x385.95, group=0, vrrConfig=N/A}
+	Refresh Rate Map:
+		For ideal period 16.67ms: period = 16.67ms, intercept = 0
+		For ideal period 11.11ms: period = 11.08ms, intercept = -146226
+	mTimelines.size()=1
+VsyncDispatch:
+	Timer:
+		DebugState: Waiting
+	mTimerSlack: 0.50ms mMinVsyncDistance: 3.00ms
+	mIntendedWakeupTime: 2.99ms from now
+	mLastTimerCallback: 7.96ms ago mLastTimerSchedule: 7.51ms ago
+	Callbacks:
+		sf:  
+			workDuration: 27.60ms readyDuration: 0.00ms lastVsync: 6.27ms relative to now
+			mLastDispatchTime: -17.33ms ago
+		app:  [wake up in 2.96ms deadline in 22.96ms for vsync 50.56ms from now]
+			workDuration: 20.00ms readyDuration: 27.60ms lastVsync: 39.46ms relative to now
+			mLastDispatchTime: -39.46ms ago
+		appSf:  
+			workDuration: 11.11ms readyDuration: 27.60ms lastVsync: -4141.79ms relative to now
+			mLastDispatchTime: 4130.70ms ago
+
+SurfaceFlinger New Frontend Enabled:true
+Active Layers - layers with client handles (count = 118)
+
+Composition list
+LayerStack=0
+  Layer [71] Wallpaper BBQ wrapper 7_systemlock#71
+    visible reason= buffer=62723702390784 frame=1 color{< 0, 0, 0, 1 >}
+    bounds={0,0,2340,1080}
+    metadata{9:4bytes}
+
+  Layer [95] StatusBar$_14604#95
+    visible reason= buffer=62723702390956 frame=2881 color{< 0, 0, 0, 1 >}
+    bounds={0,0,96,1080}
+    input{(NOT_FOCUSABLE | PREVENT_SPLITTING | TRUSTED_OVERLAY) touchableRegion={0,0,96,1080}}
+    metadata{windowType:2000, internalOnly:0, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [458] NotificationShade$_14604#458
+    visible reason= buffer=62723702392678 frame=115 color{< 0, 0, 0, 1 >}
+    bounds={0,0,2340,1080}
+    input{(TRUSTED_OVERLAY | WATCH_OUTSIDE_TOUCH | DISABLE_USER_ACTIVITY) touchableRegion={-1080,-2340,4680,2160}}
+    metadata{windowType:NotificationShade, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, internalOnly:0, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [464] bbq-wrapper#464
+    visible reason= buffer=6017249181700 frame=1 color{< 0, 0, 0, 1 >}
+    bounds={0,0,2340,1080}
+    metadata{9:4bytes}
+
+  Layer [466] zygone picture#466
+    visible reason= buffer=6017249181702 frame=488 color{< 0, 0, 0, 1 >}
+    bounds={0,96,2340,1080} toDisplayTransform={ tx=0.0000 ty=96.0000 }
+    metadata{9:4bytes}
+
+
+Input list
+LayerStack=0
+  Layer [470] [Gesture Monitor] secinputdev#470
+    invisible reason=nothing to draw
+    bounds={-10800,-23400,23400,10800}
+    input{(NOT_FOCUSABLE | TRUSTED_OVERLAY | SPY) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{9:4bytes}
+
+  Layer [117] [Gesture Monitor] PalmMotion#117
+    invisible reason=nothing to draw
+    bounds={-10800,-23400,23400,10800}
+    input{(NOT_FOCUSABLE | TRUSTED_OVERLAY | SPY) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{9:4bytes}
+
+  Layer [86] [Gesture Monitor] swipe-up#86
+    invisible reason=nothing to draw
+    bounds={-10800,-23400,23400,10800}
+    input{(NOT_FOCUSABLE | TRUSTED_OVERLAY | SPY) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{9:4bytes}
+
+  Layer [79] [Gesture Monitor] edge-swipe#79
+    invisible reason=nothing to draw
+    bounds={-10800,-23400,23400,10800}
+    input{(NOT_FOCUSABLE | TRUSTED_OVERLAY | SPY) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{9:4bytes}
+
+  Layer [91] NavigationBar0$_14604#91
+    invisible reason=hidden by parent or layer flag
+    bounds={0,2230,2340,1080} toDisplayTransform={ tx=0.0000 ty=2230.0000 }
+    input{(NOT_VISIBLE | NOT_FOCUSABLE | TRUSTED_OVERLAY | WATCH_OUTSIDE_TOUCH | SLIPPERY) touchableRegion={0,2230,2230,0}}
+    metadata{windowType:2019, internalOnly:0, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [458] NotificationShade$_14604#458
+    visible reason= buffer=62723702392678 frame=115 color{< 0, 0, 0, 1 >}
+    bounds={0,0,2340,1080}
+    input{(TRUSTED_OVERLAY | WATCH_OUTSIDE_TOUCH | DISABLE_USER_ACTIVITY) touchableRegion={-1080,-2340,4680,2160}}
+    metadata{windowType:NotificationShade, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, internalOnly:0, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [95] StatusBar$_14604#95
+    visible reason= buffer=62723702390956 frame=2881 color{< 0, 0, 0, 1 >}
+    bounds={0,0,96,1080}
+    input{(NOT_FOCUSABLE | PREVENT_SPLITTING | TRUSTED_OVERLAY) touchableRegion={0,0,96,1080}}
+    metadata{windowType:2000, internalOnly:0, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [104] RecentsTransitionOverlay$_15082#104
+    invisible reason=hidden by parent or layer flag
+    bounds={539,2339,2340,540} toDisplayTransform={ tx=539.0000 ty=2339.0000 }
+    input{(NO_INPUT_CHANNEL | NOT_VISIBLE | NOT_FOCUSABLE | NOT_TOUCHABLE | PREVENT_SPLITTING | TRUSTED_OVERLAY) touchableRegion={539,2339,2339,539}}
+    metadata{windowType:2632, ownerPID:15082, ownerUID:10133, surfaceType:Unsupported, internalOnly:0, taskId:1, canReceiveInput:0, 9:4bytes, 5:4bytes}
+
+  Layer [101] Input Consumer recents_animation_input_consumer#101
+    invisible reason=hidden by parent or layer flag
+    bounds={0,0,2340,1080}
+    input{(NOT_VISIBLE | TRUSTED_OVERLAY) touchableRegion={0,0,2340,1080}}
+    metadata{9:4bytes}
+
+  Layer [318] a428969 ActivityRecordInputSink com.android.settings/.applications.InstalledAppDetailsTop#318
+    invisible reason=hidden by parent or layer flag
+    bounds={0,0,2340,1080}
+    input{(NO_INPUT_CHANNEL | NOT_VISIBLE | NOT_FOCUSABLE | NOT_TOUCHABLE) replaceTouchableRegionWithCrop touchableRegion={0,0,2340,1080}}
+    metadata{9:4bytes}
+
+  Layer [298] 4e2e080 ActivityRecordInputSink com.sec.android.app.launcher/com.android.quickstep.RecentsActivity#298
+    invisible reason=hidden by parent or layer flag
+    bounds={-10800,-23400,23400,10800}
+    input{(NO_INPUT_CHANNEL | NOT_VISIBLE | NOT_FOCUSABLE | NOT_TOUCHABLE) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{taskId:3491, 9:4bytes}
+
+  Layer [241] 9951357 ActivityRecordInputSink com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity#241
+    invisible reason=hidden by parent or layer flag
+    bounds={0,0,2340,1080}
+    input{(NO_INPUT_CHANNEL | NOT_VISIBLE | NOT_FOCUSABLE | NOT_TOUCHABLE) replaceTouchableRegionWithCrop touchableRegion={0,0,2340,1080}}
+    metadata{9:4bytes}
+
+  Layer [164] f131cf4 ActivityRecordInputSink com.sec.android.app.launcher/.Launcher#164
+    invisible reason=hidden by parent or layer flag
+    bounds={-10800,-23400,23400,10800}
+    input{(NO_INPUT_CHANNEL | NOT_VISIBLE | NOT_FOCUSABLE) replaceTouchableRegionWithCrop touchableRegion={-10799,-23399,23400,10800}}
+    metadata{taskId:3486, 9:4bytes}
+
+  Layer [70] com.android.systemui.wallpapers.ImageWallpaper$_14604#70
+    invisible reason=nothing to draw
+    bounds={0,0,2340,1080}
+    input{(NOT_FOCUSABLE | NOT_TOUCHABLE | PREVENT_SPLITTING | IS_WALLPAPER) touchableRegion={0,0,2340,1080}}
+    metadata{windowType:2013, internalOnly:0, ownerPID:14604, ownerUID:10065, surfaceType:Unsupported, canReceiveInput:0, 9:4bytes}
+
+
+Layer Hierarchy
+ ROOT
+ ├─ Display 0 name="Built-in Screen"#48
+ │  ├─ WindowedMagnification:0:31#2
+ │  │  ├─ HideDisplayCutout:0:14#3
+ │  │  │  └─ OneHanded:0:14#4
+ │  │  │     ├─ FullscreenMagnification:0:0#5
+ │  │  │     │  └─ Leaf:0:0#6
+ │  │  │     ├─ RemoteWallpaperAnim:1:1#7
+ │  │  │     │  └─ FullscreenMagnification:1:1#8
+ │  │  │     │     └─ Leaf:1:1#9
+ │  │  │     │        └─ WallpaperWindowToken{a286193 token=android.os.Binder@d331682}#68
+ │  │  │     │           └─ 1125148 com.android.systemui.wallpapers.ImageWallpaper#69
+ │  │  │     │              └─ com.android.systemui.wallpapers.ImageWallpaper$_14604#70
+ │  │  │     │                 └─ Wallpaper BBQ wrapper 7_systemlock#71
+ │  │  │     ├─ FullscreenMagnification:2:12#10
+ │  │  │     │  ├─ DefaultTaskDisplayArea_d0#11
+ │  │  │     │  │  ├─ Task=1#52
+ │  │  │     │  │  │  ├─ Task=3486#96
+ │  │  │     │  │  │  │  └─ ActivityRecord{52e37b7 u0 com.sec.an[...]ctivities.LauncherActivity t3486}#97
+ │  │  │     │  │  │  │     ├─ f131cf4 ActivityRecordInputSink com.sec.android.app.launcher/.Launcher#164
+ │  │  │     │  │  │  │     ├─ ed02ba6 com.sec.android.app.launcher[...]ncher.activities.LauncherActivity#99
+ │  │  │     │  │  │  │     ├─ ImeContainer#16 parent=97
+ │  │  │     │  │  │  │     │  └─ WindowToken{9878dcc type=2011 android.os.Binder@e88dbff}#184
+ │  │  │     │  │  │  │     │     └─ Surface(name=630ded7 InputMethod)/@0[...]mation-leash of insets_animation#425
+ │  │  │     │  │  │  │     │        └─ 630ded7 InputMethod#188
+ │  │  │     │  │  │  │     └─ 2028db2 GoogleDiscoverWindow#224
+ │  │  │     │  │  │  └─ home_task_overlay_container#53
+ │  │  │     │  │  ├─ Task=2#54
+ │  │  │     │  │  │  ├─ Split Background Layer#59
+ │  │  │     │  │  │  ├─ Task=3#55
+ │  │  │     │  │  │  │  └─ Dim layer#60
+ │  │  │     │  │  │  └─ Task=4#56
+ │  │  │     │  │  │     └─ Dim layer#61
+ │  │  │     │  │  ├─ Task=3489#234
+ │  │  │     │  │  │  └─ ActivityRecord{8e824d6 u0 com.samsun[...]g.ReceivingDialogActivity t3489}#235
+ │  │  │     │  │  │     ├─ 9951357 ActivityRecordInputSink com.[...]ngdialog.ReceivingDialogActivity#241
+ │  │  │     │  │  │     ├─ af3ce6c com.samsung.android.app.shar[...]ngdialog.ReceivingDialogActivity#236
+ │  │  │     │  │  │     └─ b2ab4ff com.samsung.android.app.shar[...]ngdialog.ReceivingDialogActivity#242
+ │  │  │     │  │  ├─ Task=3491#290
+ │  │  │     │  │  │  └─ ActivityRecord{f72afe u0 com.sec.and[...]quickstep.RecentsActivity t3491}#291
+ │  │  │     │  │  │     ├─ 4e2e080 ActivityRecordInputSink com.[...]ndroid.quickstep.RecentsActivity#298
+ │  │  │     │  │  │     └─ 8c8a686 com.sec.android.app.launcher[...]ndroid.quickstep.RecentsActivity#292
+ │  │  │     │  │  ├─ Task=3492#310
+ │  │  │     │  │  │  ├─ ActivityRecord{468afee u0 com.androi[...]tions.InstalledAppDetails t3492}#311
+ │  │  │     │  │  │  │  ├─ a428969 ActivityRecordInputSink com.[...]lications.InstalledAppDetailsTop#318
+ │  │  │     │  │  │  │  └─ d373820 com.android.settings/com.and[...]applications.InstalledAppDetails#320
+ │  │  │     │  │  │  └─ (Relative) Input Consumer recents_animation_input_consumer#101 parent=4294967295
+ │  │  │     │  │  ├─ ChangeLeashAnchor#12
+ │  │  │     │  │  └─ FloatingLeashAnchor#13
+ │  │  │     │  └─ Leaf:3:12#14
+ │  │  │     │     └─ TransientLaunchOverlayToken{e681e64 token=android.os.BinderProxy@db56ff7}#102
+ │  │  │     │        └─ 1a8a7ce RecentsTransitionOverlay#103
+ │  │  │     │           └─ RecentsTransitionOverlay$_15082#104
+ │  │  │     └─ ImePlaceholder:13:14#15
+ │  │  ├─ OneHanded:15:15#17
+ │  │  │  └─ FullscreenMagnification:15:15#18
+ │  │  │     └─ Leaf:15:15#19
+ │  │  │        └─ WindowToken{7f55a9f type=2000 android.os.BinderProxy@97adfc0}#84
+ │  │  │           └─ Surface(name=7cd84f3 StatusBar)/@0x5[...]mation-leash of insets_animation#462
+ │  │  │              └─ 7cd84f3 StatusBar#85
+ │  │  │                 └─ StatusBar$_14604#95 requestedFrameRate: {0.00 Hz FrameRateCompatibility::Default FrameRateCategory::NoPreference}
+ │  │  ├─ HideDisplayCutout:16:16#20
+ │  │  │  └─ OneHanded:16:16#21
+ │  │  │     └─ FullscreenMagnification:16:16#22
+ │  │  │        └─ Leaf:16:16#23
+ │  │  ├─ OneHanded:17:17#24
+ │  │  │  └─ FullscreenMagnification:17:17#25
+ │  │  │     └─ Leaf:17:17#26
+ │  │  │        └─ WindowToken{84a6947 type=2040 android.os.BinderProxy@8cfb9e}#82
+ │  │  │           └─ 9a61727 NotificationShade#83
+ │  │  │              └─ NotificationShade$_14604#458
+ │  │  ├─ HideDisplayCutout:18:23#27
+ │  │  │  └─ OneHanded:18:23#28
+ │  │  │     └─ FullscreenMagnification:18:23#29
+ │  │  │        └─ Leaf:18:23#30
+ │  │  │           └─ WindowToken{3faaf4e type=2415 android.os.BinderProxy@a96a49}#72
+ │  │  │              └─ 77a986f LockscreenShortcutBlur#73
+ │  │  ├─ Leaf:24:25#31
+ │  │  │  ├─ WindowToken{b5eed09 type=2019 android.os.BinderProxy@b6ac2d3}#77
+ │  │  │  │  └─ Surface(name=dcfd05c NavigationBar0)[...]mation-leash of insets_animation#461
+ │  │  │  │     └─ dcfd05c NavigationBar0#78
+ │  │  │  │        └─ NavigationBar0$_14604#91
+ │  │  │  ├─ WindowToken{31230b0 type=2024 android.os.BinderProxy@bbc1157}#80
+ │  │  │  │  └─ d19e1a6 EdgeBackGestureHandler0#81
+ │  │  │  └─ WindowToken{84ed738 type=2024 android.os.BinderProxy@a9af79b}#89
+ │  │  │     └─ c74e311 SecondaryHomeHandle0#90
+ │  │  └─ HideDisplayCutout:26:31#32
+ │  │     └─ OneHanded:26:31#33
+ │  │        ├─ FullscreenMagnification:26:27#34
+ │  │        │  └─ Leaf:26:27#35
+ │  │        │     └─ WindowToken{84e07fb type=2228 android.os.BinderProxy@2f7358a}#468
+ │  │        │        └─ 6ca1018 KeyguardBiometricToastView#469
+ │  │        ├─ Leaf:28:28#36
+ │  │        └─ FullscreenMagnification:29:31#37
+ │  │           └─ Leaf:29:31#38
+ │  │              ├─ WindowToken{a10e304 type=2016 android.os.BinderProxy@11d3c1}#57
+ │  │              │  └─ a3e423c ShellDropTarget#58
+ │  │              └─ WindowToken{248c2e2 type=2032 android.os.Binder@4a454c4}#108
+ │  ├─ HideDisplayCutout:32:35#39
+ │  │  ├─ OneHanded:32:32#40
+ │  │  │  └─ Leaf:32:32#41
+ │  │  ├─ FullscreenMagnification:33:33#42
+ │  │  │  └─ Leaf:33:33#43
+ │  │  └─ OneHanded:34:35#44
+ │  │     └─ FullscreenMagnification:34:35#45
+ │  │        └─ Leaf:34:35#46
+ │  ├─ Leaf:36:36#47
+ │  ├─ Accessibility Overlays#51
+ │  ├─ Input Overlays#50
+ │  │  ├─ [Gesture Monitor] edge-swipe#79
+ │  │  ├─ [Gesture Monitor] swipe-up#86
+ │  │  ├─ [Gesture Monitor] PalmMotion#117
+ │  │  └─ [Gesture Monitor] secinputdev#470
+ │  └─ Display Overlays#49
+ └─ zygone#463
+    └─ bbq-wrapper#464
+       ├─ zygone pixels#465
+       ├─ zygone cursor#467
+       └─ zygone picture#466
+Offscreen Hierarchy
+ ROOT
+
+Display 4627039422300187648 (active) HWC layers:
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Layer name
+           Z |  Window Type |  Comp Type |  Transform |   Disp Frame (LTRB) |          Source Crop (LTRB) |     Frame Rate (Explicit) (Seamlessness) [Focused]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ bbq-wrapper#464
+          15 |            0 |     DEVICE |          0 |    0    0 1080 2340 |    0.0    0.0 1080.0 2340.0 |                                              [ ]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+ zygone picture#466
+          16 |            0 |     DEVICE |          0 |    0   96 1080 2340 |    0.0    0.0 1080.0 2244.0 |                                              [ ]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Displays (1 entries)
+Display 4627039422300187648
+    connectionType=Internal
+    colorModes=
+        ColorMode::NATIVE
+    deviceProductInfo={name="MTKDEV", manufacturerPnpId=MTK, productId=35638, manufactureWeek=42, manufactureYear=2021, relativeAddress=[]}
+    name="MTKDEV"
+    powerMode=On
+    HFR Mode=0
+    renderRate=90.00 Hz
+    activeMode={id=0, hwcId=0, resolution=1080x2340, vsyncRate=90.00 Hz, dpi=391.89x385.95, group=0, vrrConfig=N/A}
+    displayModes=
+        {id=0, hwcId=0, resolution=1080x2340, vsyncRate=90.00 Hz, dpi=391.89x385.95, group=0, vrrConfig=N/A}
+        {id=1, hwcId=1, resolution=1080x2340, vsyncRate=60.00 Hz, dpi=391.89x385.95, group=0, vrrConfig=N/A}
+    displayManagerPolicy={defaultModeId=0, allowGroupSwitching=false, primaryRanges={physical=[90.00 Hz, 90.00 Hz], render=[90.00 Hz, 90.00 Hz]}, appRequestRanges={physical=[90.00 Hz, 90.00 Hz], render=[90.00 Hz, 90.00 Hz]} idleScreenConfig=nullptr}
+    frameRateOverrideConfig=Disabled
+    idleTimer=
+        interval=nullopt
+        controller=Platform
+
+Display 4627039422300187648 (physical, "MTKDEV")
+   Composition Display State:
+   isEnabled=true isSecure=true usesDeviceComposition=true 
+   usesClientComposition=false flipClientTarget=false reusedClientComposition=false 
+   layerFilter={layerStack=0 toInternalDisplay=true }
+   transform (ROT_0) (IDENTITY)
+   layerStackSpace=ProjectionSpace{bounds=Rect(0, 0, 1080, 2340), content=Rect(0, 0, 1080, 2340), orientation=ROTATION_0} 
+   framebufferSpace=ProjectionSpace{bounds=Rect(0, 0, 1080, 2340), content=Rect(0, 0, 1080, 2340), orientation=ROTATION_0} 
+   orientedDisplaySpace=ProjectionSpace{bounds=Rect(0, 0, 1080, 2340), content=Rect(0, 0, 1080, 2340), orientation=ROTATION_0} 
+   displaySpace=ProjectionSpace{bounds=Rect(0, 0, 1080, 2340), content=Rect(0, 0, 1080, 2340), orientation=ROTATION_0} 
+   needsFiltering=false 
+   colorMode=NATIVE (0) renderIntent=COLORIMETRIC (0) dataspace=UNKNOWN (0) 
+   colorTransformMatrix=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]] 
+   displayBrightnessNits=-1.000000 sdrWhitePointNits=-1.000000 clientTargetBrightness=1.000000 displayBrightness=nullopt 
+   compositionStrategyPredictionState=DISABLED 
+   
+   treat170mAsSrgb=true 
+
+   Composition Display Color State:
+   HWC Support: wideColorGamut=false hdr10plus=false hdr10=false hlg=false dv=false metadata=0 
+   Hdr Luminance Info:desiredMinLuminance=0.000000 desiredMaxLuminance=500.000000 desiredMaxAverageLuminance=500.000000 
+
+   Composition RenderSurface State:
+   size=[1080 2340] ANativeWindow=0xb400007e05441010 (format 1) 
+   FramebufferSurface
+      mDataspace=Default (0)
+      mAbandoned=0
+      - BufferQueue mMaxAcquiredBufferCount=3 mMaxDequeuedBufferCount=1
+        mDequeueBufferCannotBlock=0 mAsyncMode=0
+        mQueueBufferCanDrop=0 mLegacyBufferDrop=1
+        default-size=[1080x2340] default-format=1         transform-hint=00 frame-counter=1431
+        mTransformHintInUse=00 mAutoPrerotation=0
+      FIFO(0):
+      (mConsumerName=FramebufferSurface, mConnectedApi=1, mConsumerUsageBits=6656, mId=360700000000, producer=[13831:/system/bin/surfaceflinger], consumer=[13831:/system/bin/surfaceflinger])
+      Slots:
+       >[01:0xb400007e26e4eb00] state=ACQUIRED 0xb400007e26e5c400 frame=1431 [1080x2340:1088,  1]
+        [00:0xb400007e26e4ea00] state=FREE     0xb400007e26e5c180 frame=1428 [1080x2340:1088,  1]
+        [03:0xb400007e05461100] state=FREE     0xb400007e26e5c680 frame=1429 [1080x2340:1088,  1]
+        [02:0xb400007e05461000] state=FREE     0xb400007e26e5c540 frame=1430 [1080x2340:1088,  1]
+   *BufferQueueDump mIsBackupBufInited=0, mAcquiredBufs(size=1)
+    [00] handle=0xb400007e26e5c400, fence=0xb400007e0592d5d0, time=0x1dd423f3ca0, xform=0x00
+    FPS ring buffer:
+    (0) 23:35:00.327 fps=0.02  dur=59979.89      max=59979.89      min=59979.89
+    (1) 23:36:00.367 fps=0.02  dur=60040.21      max=60040.21      min=60040.21
+    (2) 23:36:03.765 fps=0.29  dur=3397.76       max=3397.76       min=3397.76
+    (3) 23:37:00.372 fps=0.02  dur=56607.23      max=56607.23      min=56607.23
+    (4) 23:38:00.385 fps=0.02  dur=60013.05      max=60013.05      min=60013.05
+    (5) 23:38:35.563 fps=0.03  dur=35177.18      max=35177.18      min=35177.18
+    (6) 23:32:00.334 fps=0.02  dur=60030.35      max=60030.35      min=60030.35
+    (7) 23:33:00.347 fps=0.02  dur=60012.87      max=60012.87      min=60012.87
+    (8) 23:33:05.366 fps=0.20  dur=5019.56       max=5019.56       min=5019.56
+    (9) 23:34:00.347 fps=0.02  dur=54980.95      max=54980.95      min=54980.95
+
+   2 Layers
+  - Output Layer 0xb400007def3a8600(bbq-wrapper#464)
+        Region visibleRegion (this=0xb400007def3a8678, count=1)
+    [  0,   0, 1080,  96]
+        Region visibleNonTransparentRegion (this=0xb400007def3a86e0, count=1)
+    [  0,   0, 1080,  96]
+        Region coveredRegion (this=0xb400007def3a8748, count=1)
+    [  0,  96, 1080, 2340]
+        Region output visibleRegion (this=0xb400007def3a8820, count=1)
+    [  0,   0, 1080,  96]
+        Region shadowRegion (this=0xb400007def3a8888, count=1)
+    [  0,   0,   0,   0]
+        Region outputSpaceBlockingRegionHint (this=0xb400007def3a8920, count=1)
+    [  0,   0,   0,   0]
+      forceClientComposition=false clearClientTarget=false displayFrame=[0 0 1080 2340] sourceCrop=[0.000000 0.000000 1080.000000 2340.000000] bufferTransform=0 (0) dataspace=UNKNOWN (0) whitePointNits=-1.000000 dimmingRatio=1.000000 override buffer=0x0 override acquire fence=0x0 override display frame=[0 0 -1 -1] override dataspace=UNKNOWN (0) override display space=ProjectionSpace{bounds=Rect(0, 0, -1, -1), content=Rect(0, 0, -1, -1), orientation=ROTATION_0} override damage region=  Region  (this=0xb400007def3a89d0, count=1)
+    [  0,   0,  -1,  -1]
+ override visible region=  Region  (this=0xb400007def3a8a38, count=1)
+    [  0,   0,   0,   0]
+ override peekThroughLayer=0x0 override disableBackgroundBlur=false 
+      hwc: layer=0x0866 composition=DEVICE (2) 
+  - Output Layer 0xb400007df12adc00(zygone picture#466)
+        Region visibleRegion (this=0xb400007df12adc78, count=1)
+    [  0,  96, 1080, 2340]
+        Region visibleNonTransparentRegion (this=0xb400007df12adce0, count=1)
+    [  0,  96, 1080, 2340]
+        Region coveredRegion (this=0xb400007df12add48, count=1)
+    [  0,   0,   0,   0]
+        Region output visibleRegion (this=0xb400007df12ade20, count=1)
+    [  0,  96, 1080, 2340]
+        Region shadowRegion (this=0xb400007df12ade88, count=1)
+    [  0,   0,   0,   0]
+        Region outputSpaceBlockingRegionHint (this=0xb400007df12adf20, count=1)
+    [  0,   0,   0,   0]
+      forceClientComposition=false clearClientTarget=false displayFrame=[0 96 1080 2340] sourceCrop=[0.000000 0.000000 1080.000000 2244.000000] bufferTransform=0 (0) dataspace=V0_SRGB (142671872) whitePointNits=-1.000000 dimmingRatio=1.000000 override buffer=0x0 override acquire fence=0x0 override display frame=[0 0 -1 -1] override dataspace=UNKNOWN (0) override display space=ProjectionSpace{bounds=Rect(0, 0, -1, -1), content=Rect(0, 0, -1, -1), orientation=ROTATION_0} override damage region=  Region  (this=0xb400007df12adfd0, count=1)
+    [  0,   0,  -1,  -1]
+ override visible region=  Region  (this=0xb400007df12ae038, count=1)
+    [  0,   0,   0,   0]
+ override peekThroughLayer=0x0 override disableBackgroundBlur=false 
+      hwc: layer=0x0867 composition=DEVICE (2) 
+
+
+SurfaceFlinger global state:
+
+ ------------RE GLES------------
+EGL implementation : 1.4 Android META-EGL
+EGL_ANDROID_front_buffer_auto_refresh EGL_ANDROID_get_native_client_buffer EGL_ANDROID_presentation_time EGL_EXT_surface_CTA861_3_metadata EGL_EXT_surface_SMPTE2086_metadata EGL_KHR_get_all_proc_addresses EGL_KHR_swap_buffers_with_damage EGL_ANDROID_get_frame_timestamps EGL_ANDROID_image_native_buffer EGL_ANDROID_native_fence_sync EGL_ANDROID_recordable EGL_EXT_create_context_robustness EGL_EXT_image_gl_colorspace EGL_EXT_pixel_format_float EGL_EXT_protected_content EGL_EXT_yuv_surface EGL_IMG_context_priority EGL_KHR_config_attribs EGL_KHR_create_context EGL_KHR_fence_sync EGL_KHR_gl_colorspace EGL_KHR_gl_renderbuffer_image EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_image EGL_KHR_image_base EGL_KHR_mutable_render_buffer EGL_KHR_no_config_context EGL_KHR_partial_update EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_NV_context_priority_realtime 
+GLES: ARM, Mali-G57 MC2, OpenGL ES 3.2 v1.r38p1
+GL_EXT_debug_marker GL_ARM_rgba8 GL_ARM_mali_shader_binary GL_OES_depth24 GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_OES_packed_depth_stencil GL_OES_rgb8_rgba8 GL_EXT_read_format_bgra GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_standard_derivatives GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_EGL_sync GL_OES_texture_npot GL_OES_vertex_half_float GL_OES_required_internalformat GL_OES_vertex_array_object GL_OES_mapbuffer GL_EXT_texture_format_BGRA8888 GL_EXT_texture_rg GL_EXT_texture_type_2_10_10_10_REV GL_OES_fbo_render_mipmap GL_OES_element_index_uint GL_EXT_shadow_samplers GL_OES_texture_compression_astc GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_hdr GL_KHR_texture_compression_astc_sliced_3d GL_EXT_texture_compression_astc_decode_mode GL_EXT_texture_compression_astc_decode_mode_rgb9e5 GL_KHR_debug GL_EXT_occlusion_query_boolean GL_EXT_disjoint_timer_query GL_EXT_blend_minmax GL_EXT_discard_framebuffer GL_OES_get_program_binary GL_OES_texture_3D GL_EXT_texture_storage GL_EXT_multisampled_render_to_texture GL_EXT_multisampled_render_to_texture2 GL_OES_surfaceless_context GL_OES_texture_stencil8 GL_EXT_shader_pixel_local_storage GL_ARM_shader_framebuffer_fetch GL_ARM_shader_framebuffer_fetch_depth_stencil GL_ARM_mali_program_binary GL_EXT_sRGB GL_EXT_sRGB_write_control GL_EXT_texture_sRGB_decode GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OES_texture_storage_multisample_2d_array GL_OES_shader_image_atomic GL_EXT_robustness GL_EXT_draw_buffers_indexed GL_OES_draw_buffers_indexed GL_EXT_texture_border_clamp GL_OES_texture_border_clamp GL_EXT_texture_cube_map_array GL_OES_texture_cube_map_array GL_OES_sample_variables GL_OES_sample_shading GL_OES_shader_multisample_interpolation GL_EXT_shader_io_blocks GL_OES_shader_io_blocks GL_EXT_tessellation_shader GL_OES_tessellation_shader GL_EXT_primitive_bounding_box GL_OES_primitive_bounding_box GL_EXT_geometry_shader GL_OES_geometry_shader GL_ANDROID_extension_pack_es31a GL_EXT_gpu_shader5 GL_OES_gpu_shader5 GL_EXT_texture_buffer GL_OES_texture_buffer GL_EXT_copy_image GL_OES_copy_image GL_EXT_shader_non_constant_global_initializers GL_EXT_color_buffer_half_float GL_EXT_unpack_subimage GL_EXT_color_buffer_float GL_EXT_float_blend GL_EXT_YUV_target GL_OVR_multiview GL_OVR_multiview2 GL_OVR_multiview_multisampled_render_to_texture GL_KHR_robustness GL_KHR_robust_buffer_access_behavior GL_EXT_draw_elements_base_vertex GL_OES_draw_elements_base_vertex GL_EXT_protected_textures GL_EXT_buffer_storage GL_EXT_external_buffer GL_EXT_EGL_image_array GL_EXT_texture_filter_anisotropic GL_OES_texture_float_linear GL_ARM_texture_unnormalized_coordinates GL_EXT_shader_framebuffer_fetch GL_EXT_clip_control 
+RenderEngine supports protected context: 1
+RenderEngine is in protected context: 0
+RenderEngine shaders cached since last dump/primeCache: 85
+Skia CPU Caches:  0 bytes, 0.00 bytes (0.00 bytes is purgeable)
+Skia's GPU Caches:  658116 bytes, 642.69 KB (130.57 KB is purgeable)
+  Texture/RenderBuffer: 128.00 KB (1 entry)
+    skia/gpu_resources/resource_146/texture_renderbuffer: size[128.00 KB] category[Scratch] type[RenderTarget] desc[(146)       512x256  	       R8	   131072 bytes (0.12 MB)] label[TextureRenderTarget_FullyLazyProxy] purgeable_size[128.00 KB]
+  Texture: 192.00 bytes (2 entries)
+    skia/gpu_resources/resource_29/texture: size[64.00 bytes] category[Image] type[Texture] desc[(29)          8x8    	       R8	       64 bytes (0.06 KB)] label[ProxyProvider_CreateNonMippedProxyFromBitmap] purgeable_size[64.00 bytes]
+    skia/gpu_resources/resource_8/texture: size[128.00 bytes] type[Texture] desc[(8)         128x1    	       R8	      128 bytes (0.12 KB)] category[Scratch] label[ProxyProvider_CreateNonMippedProxyFromBitmap]
+  Other: 514.50 KB (5 entries)
+    skia/gpu_resources/resource_3: size[1.88 KB] category[Other] type[Buffer Object] desc[          	           Vertex	     1920 bytes (0.00 MB)] label[MakeGlBuffer] purgeable_size[1.88 KB]
+    skia/gpu_resources/resource_2: size[180.00 bytes] category[Other] type[Buffer Object] desc[          	            Index	      180 bytes (0.18 KB)] label[MakeGlBuffer] purgeable_size[180.00 bytes]
+    skia/gpu_resources/resource_147: size[272.00 bytes] category[Other] type[Buffer Object] desc[          	           Vertex	      272 bytes (0.27 KB)] label[MakeGlBuffer] purgeable_size[272.00 bytes]
+    skia/gpu_resources/resource_148: size[192.00 bytes] type[Buffer Object] desc[          	            Index	      192 bytes (0.19 KB)] category[Other] label[MakeGlBuffer] purgeable_size[192.00 bytes]
+    skia/gpu_resources/resource_149: size[512.00 KB] type[StencilAttachment] desc[            512x256  	 STENCIL8	   524288 bytes (0.50 MB)] category[Other] label[GLAttachmentMakeStencil]
+Skia's Wrapped Objects:
+  Texture/RenderBuffer: 38.62 MB (5 entries)
+    skia/gpu_resources/resource_262/texture_renderbuffer: size[9.64 MB]
+    skia/gpu_resources/resource_252/texture_renderbuffer: size[9.64 MB]
+    skia/gpu_resources/resource_257/texture_renderbuffer: size[9.64 MB]
+    skia/gpu_resources/resource_247/texture_renderbuffer: size[9.64 MB]
+    skia/gpu_resources/resource_235/texture_renderbuffer: size[56.31 KB]
+RenderEngine tracked buffers: 36
+Dumping buffer ids...
+- 0x5790000000c - 1 refs 
+- 0x5790000000a - 1 refs 
+- 0x57900000001 - 1 refs 
+- 0x57900000000 - 1 refs 
+- 0x57900000004 - 1 refs 
+- 0x390c00000761 - 1 refs 
+- 0x390c00000762 - 1 refs 
+- 0x390c00000763 - 1 refs 
+- 0x390c00000764 - 1 refs 
+- 0x390c00000765 - 1 refs 
+- 0x390c00000766 - 1 refs 
+- 0x3aea00000047 - 1 refs 
+- 0x3aea00000046 - 1 refs 
+- 0x3aea0000003f - 1 refs 
+- 0x360700000000 - 1 refs 
+- 0x57900000006 - 1 refs 
+- 0x360700000001 - 1 refs 
+- 0x3aea00000030 - 1 refs 
+- 0x3aea0000002f - 1 refs 
+- 0x390c000002bf - 1 refs 
+- 0x390c000000bd - 1 refs 
+- 0x390c000000ae - 1 refs 
+- 0x390c000000ac - 1 refs 
+- 0x390c000000aa - 1 refs 
+- 0x390c000000a0 - 1 refs 
+- 0x390c000000a2 - 1 refs 
+- 0x390c000000a3 - 1 refs 
+- 0x390c000000a5 - 1 refs 
+- 0x390c000000a4 - 1 refs 
+- 0x57900000008 - 1 refs 
+- 0x360700000003 - 1 refs 
+- 0x360700000002 - 1 refs 
+- 0x390c0000009f - 1 refs 
+- 0x360700000013 - 1 refs 
+- 0x390c000000bc - 1 refs 
+- 0x390c00000000 - 1 refs 
+RenderEngine AHB/BackendTexture cache size: 36
+Dumping buffer ids...
+- 0x5790000000c
+- 0x5790000000a
+- 0x57900000001
+- 0x57900000000
+- 0x57900000004
+- 0x390c00000761
+- 0x390c00000762
+- 0x390c00000763
+- 0x390c00000764
+- 0x390c00000765
+- 0x390c00000766
+- 0x3aea00000047
+- 0x3aea00000046
+- 0x3aea0000003f
+- 0x360700000000
+- 0x57900000006
+- 0x360700000001
+- 0x3aea00000030
+- 0x3aea0000002f
+- 0x390c000002bf
+- 0x390c000000bd
+- 0x390c000000ae
+- 0x390c000000ac
+- 0x390c000000aa
+- 0x390c000000a0
+- 0x390c000000a2
+- 0x390c000000a3
+- 0x390c000000a5
+- 0x390c000000a4
+- 0x57900000008
+- 0x360700000003
+- 0x360700000002
+- 0x390c0000009f
+- 0x360700000013
+- 0x390c000000bc
+- 0x390c00000000
+
+Skia's GPU Protected Caches:  0 bytes, 0.00 bytes (0.00 bytes is purgeable)
+Skia's Protected Wrapped Objects:
+
+RenderEngine runtime effects: 5
+- inputDataspace: (deprecated) sRGB sRGB Full range
+- outputDataspace: DCI-P3 sRGB Full range
+undoPremultipliedAlpha: true
+- inputDataspace: (deprecated) sRGB sRGB Full range
+- outputDataspace: (deprecated) sRGB sRGB Full range
+undoPremultipliedAlpha: true
+- inputDataspace: (deprecated) sRGB sRGB Full range
+- outputDataspace: (deprecated) sRGB sRGB Full range
+undoPremultipliedAlpha: false
+- inputDataspace: (deprecated) sRGB sRGB Full range
+- outputDataspace: DCI-P3 sRGB Full range
+undoPremultipliedAlpha: false
+- inputDataspace: Default
+- outputDataspace: (deprecated) sRGB sRGB Full range
+undoPremultipliedAlpha: false
+
+ClientCache state:
+ Cache owner: 0xb400007def328400
+	ID: 6017249181706, size: 1080x2244
+	ID: 6017249181704, size: 1080x2244
+	ID: 6017249181702, size: 1080x2244
+	ID: 6017249181708, size: 1080x2244
+	ID: 6017249181697, size: 1080x2244
+	ID: 6017249181696, size: 1080x2244
+	ID: 6017249181700, size: 1080x2340
+ Cache owner: 0xb400007def3284a0
+ Cache owner: 0xb400007def32b880
+ Cache owner: 0xb400007e058f0da0
+	ID: 64776696758335, size: 1x1
+	ID: 64776696758342, size: 1x1
+	ID: 64776696758319, size: 1x1
+	ID: 64776696758343, size: 1x1
+	ID: 64776696758320, size: 1x1
+ Cache owner: 0xb400007e05910360
+ Cache owner: 0xb400007e25206be0
+	ID: 62723702392673, size: 1080x2340
+	ID: 62723702392674, size: 1080x2340
+	ID: 62723702392675, size: 1080x2340
+	ID: 62723702392676, size: 1080x2340
+	ID: 62723702392677, size: 1080x2340
+	ID: 62723702392678, size: 1080x2340
+	ID: 62723702391487, size: 1080x110
+	ID: 62723702390973, size: 1080x110
+	ID: 62723702390958, size: 1080x96
+	ID: 62723702390956, size: 1080x96
+	ID: 62723702390954, size: 1080x96
+	ID: 62723702390949, size: 1080x110
+	ID: 62723702390948, size: 1080x96
+	ID: 62723702390947, size: 1080x110
+	ID: 62723702390946, size: 1080x96
+	ID: 62723702390944, size: 1080x96
+	ID: 62723702390943, size: 1080x110
+	ID: 62723702390972, size: 1080x110
+	ID: 62723702390784, size: 1080x2340
+ Cache owner: 0xb400007e25208c60
+ Cache owner: 0xb400007e25209c00
+ Cache owner: 0xb400007e2520a240
+ Cache owner: 0xb400007e2520a9c0
+ Cache owner: 0xb400007e253b3120
+  Region undefinedRegion (this=0xb400007e26e58608, count=1)
+    [  0,   0,   0,   0]
+  orientation=ROTATION_0, isPoweredOn=1
+  transaction-flags         : 00000010
+  peak-refresh-rate         : 90.00 Hz
+  x-dpi                     : 391.89
+  y-dpi                     : 385.95
+  transaction time: 0.000000 us
+
+Transaction tracing: disabled
+
+Planner is disabled
+h/w composer state:
+  h/w composer enabled
+android.hardware.graphics.composer3.IComposer version:1 hash:6e0e98f955d0bf3e7502a30fac0465e56cc98e75Display(0), active_config 0
+ visible_layers:2 invisible_layers:0 commit_layers:3 ct_handle:0xb4000072672513c0 alloc_id:145 unchanged:0 ct_fbdc:1 hbm:0 mml:0 disp_pq:1 mdp_disp_pq:0 mdp_disp_pq_query_support:0
++----------+-------------------------------+----------+-------+----------------------------------+---+------------+-+-------------------+------------+----------------+--------+-----------+----------+
+| layer id |             handle / alloc_id |      fmt | blend |                             comp | tr|         ds |c|        pq         |      usage | gralloc status |   caps | unchanged | inactive |
++----------+-------------------------------+----------+-------+----------------------------------+---+------------+-+-------------------+------------+----------------+--------+-----------+----------+
+|      102 | 0xb400007267252a40 /     2557 |        2 |   NON | DEV(      UI,DEV, HWCL:  455)   0|  0|          0 |0|0,  0,0,0,0,0, 0, 0|         933|        20000000|      40|          0|         0|
++----------+-------------------------------+----------+-------+----------------------------------+---+------------+-+-------------------+------------+----------------+--------+-----------+----------+
+|      103 | 0xb400007267252b80 /     2558 |        5 |   NON | DEV(      MM,DEV, HWCL:  468)   0|  0|  142671872 |0|0,  0,0,0,0,0, 0, 0|         903|        80000000|      40|          0|         0|
++----------+-------------------------------+----------+-------+----------------------------------+---+------------+-+-------------------+------------+----------------+--------+-----------+----------+
+      102: bbq-adapter#0(BLAST Consumer)0, usage:0x0 flags:0x0 hdr:0x0
+      103: AHardwareBuffer pid [1401], usage:0x0 flags:0x0 hdr:0x0
+m_current_set, isValid:0 stable_cnt:0 cycle_stable_cnt:0 
+Color Mode & Render Intent
+	current state: color_mode[0] render_intent[0] pq_mode_id[0]
+	ColorMode 0: RenderIntent[0](id=0 range=0),
+
+CpuSet & Scenario:
+	cpu_set: 0x0
+	scenario_hint: 0x0
+
+Driver Support:
+	3x4_disp_color_transform:0
+
+Color Matrix
+[ 1.000000 0.000000 0.000000 0.000000 ]
+[ 0.000000 1.000000 0.000000 0.000000 ]
+[ 0.000000 0.000000 1.000000 0.000000 ]
+[ 0.000000 0.000000 0.000000 1.000000 ]
+----------DRMDEV Color Matrix----------
+Result Error No: 0
+ 2048,     0,     0,     0
+    0,  2048,     0,     0
+    0,     0,  2048,     0
+    0,     0,     0,  2048
+---------------------------------------
+dpy 0, fb_cache:
+cache, id: 102, alloc_id 2557, fb_id 112, fmt 0x2
+cache, id: 103, alloc_id 2559, fb_id 115, fmt 0x1
+cache, id: 103, alloc_id 2563, fb_id 107, fmt 0x1
+cache, id: 103, alloc_id 2564, fb_id 109, fmt 0x1
+dpy 1, fb_cache:
+dpy 2, fb_cache:
+dpy 3, fb_cache:
+Current fb in DrmModeResource
+m_dsi_switch_func 0, m_dsi_switch 0
+
+LayerBrightness: cache size=1
+    blob_id=117 count=2 value=1.00000
+Plane state: state size=7
+    crtc_id=60 layer_index=0 enable=1 blob_id=117
+    crtc_id=60 layer_index=1 enable=1 blob_id=117
+    crtc_id=60 layer_index=2 enable=0 blob_id=117
+    crtc_id=60 layer_index=3 enable=0 blob_id=118
+    crtc_id=60 layer_index=4 enable=0 blob_id=118
+    crtc_id=60 layer_index=5 enable=0 blob_id=118
+    crtc_id=60 layer_index=6 enable=0 blob_id=118
+Pending delete blob: blob size=0
+
+LayerColorTransform: cache size=1
+    blob_id=118 count=2 value=1.00000,0.00000,0.00000,0.00000,  0.00000,1.00000,0.00000,0.00000,  0.00000,0.00000,1.00000,0.00000,  0.00000,0.00000,0.00000,1.00000,
+Plane state: state size=7
+    crtc_id=60 layer_index=0 enable=1 blob_id=118
+    crtc_id=60 layer_index=1 enable=1 blob_id=118
+    crtc_id=60 layer_index=2 enable=0 blob_id=118
+    crtc_id=60 layer_index=3 enable=0 blob_id=119
+    crtc_id=60 layer_index=4 enable=0 blob_id=119
+    crtc_id=60 layer_index=5 enable=0 blob_id=119
+    crtc_id=60 layer_index=6 enable=0 blob_id=119
+Pending delete blob: blob size=0
+
+     FPS ring buffer:
+     (0) 23:37:00.312 fps=0.05  dur=56648.88      max=56545.57      min=10.49
+     (1) 23:38:00.324 fps=0.03  dur=60012.31      max=59950.78      min=61.54
+     (2) 23:38:35.456 fps=0.06  dur=35131.44      max=35068.86      min=62.58
+     (3) 23:38:36.464 fps=32.72 dur=1008.57       max=307.34        min=6.62 
+     (4) 23:38:37.473 fps=90.24 dur=1008.48       max=13.50         min=9.32 
+     (5) 23:38:38.482 fps=90.14 dur=1009.56       max=12.35         min=9.97 
+     (6) 23:38:39.482 fps=89.99 dur=1000.12       max=12.49         min=9.68 
+     (7) 23:38:40.491 fps=90.24 dur=1008.44       max=13.11         min=9.20 
+     (8) 23:36:00.297 fps=0.03  dur=60030.71      max=59969.09      min=61.62
+     (9) 23:36:03.663 fps=0.59  dur=3365.64       max=3294.77       min=70.86
+
+
+
+
+[DSI Switch state 0]
+
+[HWC Compose State (0)]
+  (0) f=0x2 x=0 y=0 w=1080 h=2340 -> x=0 y=0 w=1080 h=2340
+  (1) f=0x1 x=0 y=0 w=1080 h=2244 -> x=0 y=96 w=1080 h=2244
+  Total size: 19802880 bytes
+
+[HWC DBG Dump] log threshold:I
+  DBGLBM: 20/99 used
+
+[HWC Statistics]
+  0 - displayFrame over range
+
+[LED state]
+
+
+[Driver Support]
+  0,1-1608-4096-0,0,0,1,1
+  1,0
+
+[HWC Property]
+  0,0,1,1,0,4 ,1,1,I,1,0 ,0,0.000000,1 ,1,0,0x1,A-0,A-0,0 ,0,0,0,0,1,1,1 ,0.10,0,1,1,1,0 ,1 0 0,1,0,-1,0 ,0,0,1,0,1,1,4000000 ,1,0x2019,0x10,1,0,0,0 ,-1,0,0x0,(0,0) ,0,1000,2000000000,0 ,1
+
+[PQ Support]
+ 1,0,0,2,0
+
+[MM Buffer]
+ 0, 0
+
+[Layer Hint]
+ 0, , 0, NON
+dpy 0, m_packages size 0
+dpy 1, m_packages size 0
+dpy 2, m_packages size 0
+dpy 3, m_packages size 0
+
+[ComposerExt]
+client_list[1]
+	13831_SurfaceFlinger0
+
+ OverlayProperties:
+supportMixedColorSpaces: 0
+SupportedBufferCombinations(0 entries)
+GraphicBufferAllocator buffers:
+        Handle |        Size |     W (Stride) x H | Layers |   Format |      Usage | Requestor
+0xb400007e26e5c180 | 9945.00 KiB | 1080 (1088) x 2340 |      1 |        1 | 0x    1b00 | FramebufferSurface
+0xb400007e26e5c400 | 9945.00 KiB | 1080 (1088) x 2340 |      1 |        1 | 0x    1b00 | FramebufferSurface
+0xb400007e26e5c540 | 9945.00 KiB | 1080 (1088) x 2340 |      1 |        1 | 0x    1b00 | FramebufferSurface
+0xb400007e26e5c680 | 9945.00 KiB | 1080 (1088) x 2340 |      1 |        1 | 0x    1b00 | FramebufferSurface
+0xb400007e26e5d1c0 |   57.38 KiB |  424 ( 432) x   34 |      1 |        1 | 0x     303 | RegionSamplingThread
+Total allocated by GraphicBufferAllocator (estimate): 39837.38 KB
+Imported gralloc buffers:
++ name:AHardwareBuffer pid [1401], id:59373627902324, size:9537.00KiB, w/h:1080x2244, usage: 0x903, req fmt:5, fourcc/mod:875713089/0, dataspace: 0x8810000, compressed: false
+	planes: B/G/R/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:AHardwareBuffer pid [1401], id:59373627902322, size:9537.00KiB, w/h:1080x2244, usage: 0x903, req fmt:5, fourcc/mod:875713089/0, dataspace: 0x8810000, compressed: false
+	planes: B/G/R/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:AHardwareBuffer pid [1401], id:59373627902320, size:9537.00KiB, w/h:1080x2244, usage: 0x903, req fmt:5, fourcc/mod:875713089/0, dataspace: 0x8810000, compressed: false
+	planes: B/G/R/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:AHardwareBuffer pid [1401], id:59373627902316, size:9537.00KiB, w/h:1080x2244, usage: 0x920, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
+	planes: R/G/B/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:bbq-adapter#0(BLAST Consumer)0, id:59373627902319, size:9945.00KiB, w/h:1080x2340, usage: 0x933, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x0, compressed: false
+	planes: R/G/B/A:	 w/h:1080x2340, stride:4352 bytes, size:10183680
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902291, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902292, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:AHardwareBuffer pid [1401], id:59373627902315, size:9537.00KiB, w/h:1080x2244, usage: 0x920, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
+	planes: R/G/B/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902293, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902294, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902295, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[NotificationShade]@10048f0#27(BLAST Consumer)27, id:59373627902296, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[RecentsTransitionOverlay]@c23945b#1(BLAST Consumer)1, id:59373627901438, size:3.00KiB, w/h:1x1, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:32x16, stride:128 bytes, size:3072
++ name:VRI[RecentsTransitionOverlay]@c23945b#1(BLAST Consumer)1, id:59373627901425, size:3.00KiB, w/h:1x1, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:32x16, stride:128 bytes, size:3072
++ name:VRI[RecentsTransitionOverlay]@c23945b#1(BLAST Consumer)1, id:59373627901439, size:3.00KiB, w/h:1x1, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:32x16, stride:128 bytes, size:3072
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900155, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:AHardwareBuffer pid [1401], id:59373627902323, size:9537.00KiB, w/h:1080x2244, usage: 0x903, req fmt:5, fourcc/mod:875713089/0, dataspace: 0x8810000, compressed: false
+	planes: B/G/R/A:	 w/h:1080x2244, stride:4352 bytes, size:9765888
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900178, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900165, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:VRI[RecentsTransitionOverlay]@c23945b#1(BLAST Consumer)1, id:59373627900901, size:3.00KiB, w/h:1x1, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:32x16, stride:128 bytes, size:3072
++ name:VRI[RecentsTransitionOverlay]@c23945b#1(BLAST Consumer)1, id:59373627900900, size:3.00KiB, w/h:1x1, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:32x16, stride:128 bytes, size:3072
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900725, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900204, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900176, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900205, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900175, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900173, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900164, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:FramebufferSurface, id:59373627899909, size:10153.00KiB, w/h:1080x2340, usage: 0x1b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:VRI[StatusBar]@37bab4#3(BLAST Consumer)3, id:59373627900156, size:415.00KiB, w/h:1080x96, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x96, stride:4352 bytes, size:424960
++ name:FramebufferSurface, id:59373627899907, size:10153.00KiB, w/h:1080x2340, usage: 0x1b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:RegionSamplingThread, id:59373627899930, size:57.38KiB, w/h:424x34, usage: 0x303, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x0, compressed: false
+	planes: R/G/B/A:	 w/h:424x34, stride:1728 bytes, size:58752
++ name:VRI[NavigationBar0]@dd10df5#1(BLAST Consumer)1, id:59373627900174, size:484.00KiB, w/h:1080x110, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x112, stride:4352 bytes, size:495616
++ name:FramebufferSurface, id:59373627899908, size:10153.00KiB, w/h:1080x2340, usage: 0x1b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:FramebufferSurface, id:59373627899906, size:10153.00KiB, w/h:1080x2340, usage: 0x1b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
++ name:Wallpaper#0(BLAST Consumer)0, id:59373627899922, size:10153.00KiB, w/h:1080x2340, usage: 0x40000000000b00, req fmt:1, fourcc/mod:875708993/576460752303423602, dataspace: 0x0, compressed: true
+	planes: R/G/B/A:	 w/h:1088x2352, stride:4352 bytes, size:10396672
+Total imported by gralloc: 184316.38KiB
+FlagManager values: 
+use_adpf_cpu_hint: false
+use_skia_tracing: false
+refresh_rate_overlay_on_external_display: false
+adpf_gpu_sf: true
+adpf_use_fmq_channel: true
+connected_display: false
+enable_small_area_detection: true
+frame_rate_category_mrr: false
+misc1: true
+vrr_config: false
+hotplug2: true
+hdcp_level_hal: false
+multithreaded_present: false
+add_sf_skipped_frames_to_trace: true
+use_known_refresh_rate_for_fps_consistency: false
+cache_when_source_crop_layer_only_moved: false
+enable_fro_dependent_features: true
+display_protected: true
+fp16_client_target: false
+game_default_frame_rate: true
+enable_layer_command_batching: true
+screenshot_fence_preservation: true
+vulkan_renderengine: false
+renderable_buffer_usage: false
+vrr_bugfix_24q4: true
+restore_blur_step: true
+dont_skip_on_early_ro: true
+protected_if_client: true
+ce_fence_promise: true
+idle_screen_refresh_rate_timeout: true
+graphite_renderengine: false
+latch_unsignaled_with_auto_refresh_changed: true
+deprecate_vsync_sf: false
+allow_n_vsyncs_in_targeter: false
+detached_mirror: true
+commit_not_composited: true
+local_tonemap_screenshots: false
+override_trusted_overlay: true
+flush_buffer_slots_to_uncache: false
+force_compile_graphite_renderengine: false
+single_hop_screenshot: true
+trace_frame_rate_override: false
+TimeStats miniDump:
+Number of layers currently being tracked is 0
+Number of layers in the stats pool is 0
+
+Window Infos:
++ Layer (Display 0 name="Built-in Screen"#48) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=none
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowedMagnification:0:31#2) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (HideDisplayCutout:0:14#3) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:0:14#4) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:0:14#3
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:0:0#5) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:0:14#4
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:0:0#6) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:0:0#5
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (RemoteWallpaperAnim:1:1#7) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:0:14#4
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:1:1#8) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=RemoteWallpaperAnim:1:1#7
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:1:1#9) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:1:1#8
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WallpaperWindowToken{a286193 token=android.os.Binder@d331682}#68) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:1:1#9
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (1125148 com.android.systemui.wallpapers.ImageWallpaper#69) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WallpaperWindowToken{a286193 token=android.os.Binder@d331682}#68
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (com.android.systemui.wallpapers.ImageWallpaper$_14604#70) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2340], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=1125148 com.android.systemui.wallpapers.ImageWallpaper#69
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={surfaceType:Unsupported, ownerUID:10065, canReceiveInput:0, 9:4bytes, ownerPID:14604, internalOnly:0, windowType:2013}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Wallpaper BBQ wrapper 7_systemlock#71) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000100, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=com.android.systemui.wallpapers.ImageWallpaper$_14604#70
+      zOrderRelativeOf=none
+      activeBuffer=[1080x2340:2816,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:2:12#10) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:0:14#4
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (DefaultTaskDisplayArea_d0#11) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:2:12#10
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=1#52) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={taskId:1, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=3486#96) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=1#52
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, taskId:3486}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (f131cf4 ActivityRecordInputSink com.sec.android.app.launcher/.Launcher#164) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=-2147483648, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{52e37b7 u0 com.sec.android.app.launcher/.activities.LauncherActivity t3486}#97
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ActivityRecord{52e37b7 u0 com.sec.android.app.launcher/.activities.LauncherActivity t3486}#97) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=3486#96
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ed02ba6 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity#99) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{52e37b7 u0 com.sec.android.app.launcher/.activities.LauncherActivity t3486}#97
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ImeContainer#16) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{52e37b7 u0 com.sec.android.app.launcher/.activities.LauncherActivity t3486}#97
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{9878dcc type=2011 android.os.Binder@e88dbff}#184) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ImeContainer#16
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Surface(name=630ded7 InputMethod)/@0x602d2ad - animation-leash of insets_animation#425) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=WindowToken{9878dcc type=2011 android.os.Binder@e88dbff}#184
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (630ded7 InputMethod#188) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,1056), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -24456.00, 10800.00, 22344.00]
+      parent=Surface(name=630ded7 InputMethod)/@0x602d2ad - animation-leash of insets_animation#425
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (2028db2 GoogleDiscoverWindow#224) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00001000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{52e37b7 u0 com.sec.android.app.launcher/.activities.LauncherActivity t3486}#97
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (home_task_overlay_container#53) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483647, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=1#52
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Split Background Layer#59) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=       -1, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2340], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=2#54
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=2#54) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={taskId:2, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=3#55) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=2#54
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, taskId:3}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Dim layer#60) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483647, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=3#55
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=4#56) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=2#54
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={taskId:4, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Dim layer#61) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483647, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=4#56
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=3489#234) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(457.512,1752.67), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=490.998413, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,0.000), flags=0x00000001, tr=[0.16, 0.00][0.00, 0.16], mBounds=[0.00, 95.00, 1080.00, 1175.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={taskId:3489, 9:4bytes}, cornerRadiusCrop=[0.00, 95.00, 1080.00, 1175.00],  shadowRadius=0.000, 
++ Layer (9951357 ActivityRecordInputSink com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity#241) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=-2147483648, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=ActivityRecord{8e824d6 u0 com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity t3489}#235
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ActivityRecord{8e824d6 u0 com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity t3489}#235) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=Task=3489#234
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (af3ce6c com.samsung.android.app.sharelive/com.samsung.android.app.sharelive.presentation.receivingdialog.ReceivingDialogActivity#236) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(21,1164), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-21.00, -1164.00, 1059.00, 1176.00]
+      parent=ActivityRecord{8e824d6 u0 com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity t3489}#235
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (b2ab4ff com.samsung.android.app.sharelive/com.samsung.android.app.sharelive.presentation.receivingdialog.ReceivingDialogActivity#242) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(21,1393), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-21.00, -1393.00, 1059.00, 947.00]
+      parent=ActivityRecord{8e824d6 u0 com.samsung.android.app.sharelive/.presentation.receivingdialog.ReceivingDialogActivity t3489}#235
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=3491#290) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        3, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, taskId:3491}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (4e2e080 ActivityRecordInputSink com.sec.android.app.launcher/com.android.quickstep.RecentsActivity#298) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=-2147483648, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{f72afe u0 com.sec.android.app.launcher/com.android.quickstep.RecentsActivity t3491}#291
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ActivityRecord{f72afe u0 com.sec.android.app.launcher/com.android.quickstep.RecentsActivity t3491}#291) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Task=3491#290
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (8c8a686 com.sec.android.app.launcher/com.android.quickstep.RecentsActivity#292) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=ActivityRecord{f72afe u0 com.sec.android.app.launcher/com.android.quickstep.RecentsActivity t3491}#291
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Task=3492#310) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        4, pos=(465,1784.96), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=500.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,0.000), flags=0x00000001, tr=[0.14, 0.00][0.00, 0.14], mBounds=[0.00, 96.00, 1080.00, 1176.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={taskId:3492, 9:4bytes}, cornerRadiusCrop=[0.00, 96.00, 1080.00, 1176.00],  shadowRadius=0.000, 
++ Layer (a428969 ActivityRecordInputSink com.android.settings/.applications.InstalledAppDetailsTop#318) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=-2147483648, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=ActivityRecord{468afee u0 com.android.settings/.applications.InstalledAppDetails t3492}#311
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ActivityRecord{468afee u0 com.android.settings/.applications.InstalledAppDetails t3492}#311) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=Task=3492#310
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (d373820 com.android.settings/com.android.settings.applications.InstalledAppDetails#320) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=ActivityRecord{468afee u0 com.android.settings/.applications.InstalledAppDetails t3492}#311
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Input Consumer recents_animation_input_consumer#101) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0, 1080, 2340], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=none
+      zOrderRelativeOf=Task=3492#310
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ChangeLeashAnchor#12) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        5, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FloatingLeashAnchor#13) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        6, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=DefaultTaskDisplayArea_d0#11
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:3:12#14) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:2:12#10
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (TransientLaunchOverlayToken{e681e64 token=android.os.BinderProxy@db56ff7}#102) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:3:12#14
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (1a8a7ce RecentsTransitionOverlay#103) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(539,2339), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-11339.00, -25739.00, 10261.00, 21061.00]
+      parent=TransientLaunchOverlayToken{e681e64 token=android.os.BinderProxy@db56ff7}#102
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (RecentsTransitionOverlay$_15082#104) uid=10133
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(539,2339), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000101, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1.00, 1.00]
+      parent=1a8a7ce RecentsTransitionOverlay#103
+      zOrderRelativeOf=none
+      activeBuffer=[   1x   1:2816,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={surfaceType:Unsupported, ownerPID:15082, ownerUID:10133, canReceiveInput:0, 9:4bytes, windowType:2632, internalOnly:0}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (ImePlaceholder:13:14#15) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        3, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:0:14#4
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:15:15#17) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:15:15#18) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:15:15#17
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:15:15#19) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:15:15#18
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{7f55a9f type=2000 android.os.BinderProxy@97adfc0}#84) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:15:15#19
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Surface(name=7cd84f3 StatusBar)/@0x589cfa1 - animation-leash of insets_animation#462) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowToken{7f55a9f type=2000 android.os.BinderProxy@97adfc0}#84
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (7cd84f3 StatusBar#85) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Surface(name=7cd84f3 StatusBar)/@0x589cfa1 - animation-leash of insets_animation#462
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (StatusBar$_14604#95) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000100, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 96.00]
+      parent=7cd84f3 StatusBar#85
+      zOrderRelativeOf=none
+      activeBuffer=[1080x  96:2816,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={ownerUID:10065, canReceiveInput:0, 9:4bytes, surfaceType:Unsupported, windowType:2000, internalOnly:0, ownerPID:14604}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (HideDisplayCutout:16:16#20) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:16:16#21) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:16:16#20
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:16:16#22) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:16:16#21
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:16:16#23) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:16:16#22
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:17:17#24) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        3, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:17:17#25) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:17:17#24
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:17:17#26) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:17:17#25
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{84a6947 type=2040 android.os.BinderProxy@8cfb9e}#82) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:17:17#26
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (9a61727 NotificationShade#83) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowToken{84a6947 type=2040 android.os.BinderProxy@8cfb9e}#82
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (NotificationShade$_14604#458) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000100, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=9a61727 NotificationShade#83
+      zOrderRelativeOf=none
+      activeBuffer=[1080x2340:2816,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={ownerPID:14604, surfaceType:Unsupported, windowType:NotificationShade, internalOnly:0, ownerUID:10065, 9:4bytes, canReceiveInput:0}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (HideDisplayCutout:18:23#27) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        4, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:18:23#28) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:18:23#27
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:18:23#29) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:18:23#28
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:18:23#30) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:18:23#29
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{3faaf4e type=2415 android.os.BinderProxy@a96a49}#72) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:18:23#30
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (77a986f LockscreenShortcutBlur#73) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowToken{3faaf4e type=2415 android.os.BinderProxy@a96a49}#72
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:24:25#31) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        5, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{b5eed09 type=2019 android.os.BinderProxy@b6ac2d3}#77) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:24:25#31
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Surface(name=dcfd05c NavigationBar0)/@0xcf843fa - animation-leash of insets_animation#461) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,2230), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000001, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -25630.00, 10800.00, 21170.00]
+      parent=WindowToken{b5eed09 type=2019 android.os.BinderProxy@b6ac2d3}#77
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (dcfd05c NavigationBar0#78) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,2230), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -25630.00, 10800.00, 21170.00]
+      parent=Surface(name=dcfd05c NavigationBar0)/@0xcf843fa - animation-leash of insets_animation#461
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (NavigationBar0$_14604#91) uid=10065
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,2230), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000100, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 110.00]
+      parent=dcfd05c NavigationBar0#78
+      zOrderRelativeOf=none
+      activeBuffer=[1080x 110:2816,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={ownerPID:14604, internalOnly:0, surfaceType:Unsupported, canReceiveInput:0, 9:4bytes, windowType:2019, ownerUID:10065}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{31230b0 type=2024 android.os.BinderProxy@bbc1157}#80) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:24:25#31
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (d19e1a6 EdgeBackGestureHandler0#81) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(839,880), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-11639.00, -24280.00, 9961.00, 22520.00]
+      parent=WindowToken{31230b0 type=2024 android.os.BinderProxy@bbc1157}#80
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{84ed738 type=2024 android.os.BinderProxy@a9af79b}#89) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:24:25#31
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (c74e311 SecondaryHomeHandle0#90) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(540,1170), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-11340.00, -24570.00, 10260.00, 22230.00]
+      parent=WindowToken{84ed738 type=2024 android.os.BinderProxy@a9af79b}#89
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (HideDisplayCutout:26:31#32) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        6, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowedMagnification:0:31#2
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:26:31#33) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:26:31#32
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:26:27#34) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:26:31#33
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:26:27#35) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:26:27#34
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{84e07fb type=2228 android.os.BinderProxy@2f7358a}#468) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:26:27#35
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (6ca1018 KeyguardBiometricToastView#469) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowToken{84e07fb type=2228 android.os.BinderProxy@2f7358a}#468
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes, 5:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:28:28#36) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:26:31#33
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:29:31#37) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:26:31#33
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:29:31#38) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:29:31#37
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{a10e304 type=2016 android.os.BinderProxy@11d3c1}#57) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:29:31#38
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (a3e423c ShellDropTarget#58) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=WindowToken{a10e304 type=2016 android.os.BinderProxy@11d3c1}#57
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={5:4bytes, 9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (WindowToken{248c2e2 type=2032 android.os.Binder@4a454c4}#108) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Leaf:29:31#38
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (HideDisplayCutout:32:35#39) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:32:32#40) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:32:35#39
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:32:32#41) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:32:32#40
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:33:33#42) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:32:35#39
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:33:33#43) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:33:33#42
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (OneHanded:34:35#44) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=HideDisplayCutout:32:35#39
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (FullscreenMagnification:34:35#45) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=OneHanded:34:35#44
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:34:35#46) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=FullscreenMagnification:34:35#45
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Leaf:36:36#47) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        2, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Accessibility Overlays#51) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483645, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Input Overlays#50) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483646, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer ([Gesture Monitor] edge-swipe#79) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Input Overlays#50
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer ([Gesture Monitor] swipe-up#86) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Input Overlays#50
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer ([Gesture Monitor] PalmMotion#117) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Input Overlays#50
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer ([Gesture Monitor] secinputdev#470) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,0), size=(   0,   0), crop=[  0,   0,   0,   0], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=1, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Input Overlays#50
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (Display Overlays#49) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483647, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-10800.00, -23400.00, 10800.00, 23400.00]
+      parent=Display 0 name="Built-in Screen"#48
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (zygone#463) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=2147483646, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[-50000.00, -50000.00, 50000.00, 50000.00]
+      parent=none
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (bbq-wrapper#464) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=1)
+    [  0,   0, 1080,  96]
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=Default, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000102, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=zygone#463
+      zOrderRelativeOf=none
+      activeBuffer=[1080x2340:2355,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (zygone pixels#465) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,96), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=RGBA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000003, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2244.00]
+      parent=bbq-wrapper#464
+      zOrderRelativeOf=none
+      activeBuffer=[1080x2244:2336,RGBA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (zygone cursor#467) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=0)
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        0, pos=(0,0), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=0, invalidate=0, dataspace=BT709 sRGB Full range, defaultPixelFormat=, backgroundBlurRadius=0, color=(-1.000,-1.000,-1.000,1.000), flags=0x00000000, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2340.00]
+      parent=bbq-wrapper#464
+      zOrderRelativeOf=none
+      activeBuffer=[   0x   0:   0,Unknown/None], tr=[0.00, 0.00][0.00, 0.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
++ Layer (zygone picture#466) uid=1000
+  Region TransparentRegion (this=0 count=0)
+  Region VisibleRegion (this=0 count=1)
+    [  0,  96, 1080, 2340]
+  Region SurfaceDamageRegion (this=0 count=0)
+      layerStack=   0, z=        1, pos=(0,96), size=(   0,   0), crop=[  0,   0,  -1,  -1], cornerRadius=0.000000, isProtected=0, isTrustedOverlay=0, isOpaque=1, invalidate=1, dataspace=BT709 sRGB Full range, defaultPixelFormat=BGRA_8888, backgroundBlurRadius=0, color=(0.000,0.000,0.000,1.000), flags=0x00000002, tr=[1.00, 0.00][0.00, 1.00], mBounds=[0.00, 0.00, 1080.00, 2244.00]
+      parent=bbq-wrapper#464
+      zOrderRelativeOf=none
+      activeBuffer=[1080x2244:2307,BGRA_8888], tr=[1.00, 0.00][0.00, 1.00] queued-frames=0 metadata={9:4bytes}, cornerRadiusCrop=[0.00, 0.00, 0.00, 0.00],  shadowRadius=0.000, 
+

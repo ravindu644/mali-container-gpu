@@ -1,0 +1,760 @@
+@@@@@ log.txt
+
+##### packages (12:08:55)
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://mirrors.de.sahilister.net/termux/termux-main: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+x11-repo is already the newest version (8.4-1).
+0 upgraded, 0 newly installed, 0 to remove and 74 not upgraded.
+ok   libc++
+ok   mesa
+ok   mesa-dev
+ok   libglvnd-dev
+ok   clang
+ok   make
+ok   git
+ok   binutils
+ok   pkg-config
+ok   libxcb
+ok   libx11
+ok   libglvnd
+ok   vulkan-headers
+ok   libwayland
+ok   libwayland-protocols
+ok   shaderc
+ok   spirv-cross
+ok   libxkbcommon
+ok   libdrm
+ok   libva
+ok   termux-x11-nightly
+ok   vulkan-tools
+ok   vkmark
+ok   glmark2
+ok   mesa-demos
+
+##### source (12:10:31)
+7e24bbb 2026-12-07
+
+##### build (12:10:31)
+ok   make vulkan
+ok   make bcshaders
+ok   make egl
+ok   make gles
+ok   make gl
+ok   make gbm
+-rwx------. 1 u0_a323 u0_a323  182040 Dec  7 12:10 build/libEGL.so
+-rwx------. 1 u0_a323 u0_a323  182040 Dec  7 12:10 build/libEGL.so.1
+-rwx------. 1 u0_a323 u0_a323 4938440 Dec  7 12:10 build/libGL.so
+-rwx------. 1 u0_a323 u0_a323 4938440 Dec  7 12:10 build/libGL.so.1
+-rwx------. 1 u0_a323 u0_a323  255992 Dec  7 12:07 build/libGLESv2.so
+-rwx------. 1 u0_a323 u0_a323  255992 Dec  7 12:07 build/libGLESv2.so.2
+-rwx------. 1 u0_a323 u0_a323  255992 Dec  7 12:07 build/libGLESv3.so
+-rwx------. 1 u0_a323 u0_a323  255992 Dec  7 12:07 build/libGLESv3.so.3
+-rwx------. 1 u0_a323 u0_a323 4938440 Dec  7 12:10 build/libGLX.so
+-rwx------. 1 u0_a323 u0_a323 4938440 Dec  7 12:10 build/libGLX.so.0
+-rwx------. 1 u0_a323 u0_a323   19096 Dec  7 12:10 build/libgbm.so
+-rwx------. 1 u0_a323 u0_a323   19096 Dec  7 12:10 build/libgbm.so.1
+-rwx------. 1 u0_a323 u0_a323  254800 Dec  7 12:07 build/libvulkan.so
+-rwx------. 1 u0_a323 u0_a323  254800 Dec  7 12:07 build/libvulkan.so.1
+
+##### x server (12:10:49)
+total 7
+drwxrwxrwt. 2 u0_a323 u0_a323 3452 Dec  7 12:07 .
+drwx------. 3 u0_a323 u0_a323 3452 Dec  7 12:10 ..
+srwxrwxrwx. 1 u0_a323 u0_a323    0 Dec  7 12:07 X1
+
+##### vulkaninfo (12:10:58)
+exit=0
+Vulkan Instance Version: 1.3.219
+
+
+Instance Extensions: count = 16
+-------------------------------
+VK_EXT_debug_report                    : extension revision 10
+VK_EXT_debug_utils                     : extension revision 2
+VK_EXT_headless_surface                : extension revision 1
+VK_EXT_surface_maintenance1            : extension revision 1
+VK_EXT_tooling_info                    : extension revision 1
+VK_KHR_android_surface                 : extension revision 6
+VK_KHR_device_group_creation           : extension revision 1
+VK_KHR_external_fence_capabilities     : extension revision 1
+VK_KHR_external_memory_capabilities    : extension revision 1
+VK_KHR_external_semaphore_capabilities : extension revision 1
+VK_KHR_get_physical_device_properties2 : extension revision 2
+VK_KHR_get_surface_capabilities2       : extension revision 1
+VK_KHR_surface                         : extension revision 25
+VK_KHR_surface_maintenance1            : extension revision 1
+VK_KHR_wayland_surface                 : extension revision 6
+VK_KHR_xcb_surface                     : extension revision 6
+
+Instance Layers:
+----------------
+
+Devices:
+========
+GPU0:
+	apiVersion         = 1.3.219
+	driverVersion      = 38.1.0
+	vendorID           = 0x13b5
+	deviceID           = 0x90930010
+	deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU
+	deviceName         = Mali-G57 MC2
+	driverID           = DRIVER_ID_ARM_PROPRIETARY
+	driverName         = Mali-G57 MC2
+	driverInfo         = v1.r38p1-01eac0.51dbefa0fd07f79a7a6805f21ef15c50
+	conformanceVersion = 1.3.1.0
+	deviceUUID         = 10009390-0100-0000-0000-000000000000
+	driverUUID         = 27fd6190-40d3-e83c-209f-6fb8af100a4d
+
+##### vkcube (12:11:03)
+exit=0
+Selected GPU 0: Mali-G57 MC2, type: IntegratedGpu, apiVersion: 4206811 (1.3.219), driverVersion: 159387648 (38.1.0) 
+[vkdt] BC emulation active, 16 shaders loaded from /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders
+
+##### vkmark (12:11:10)
+exit=0
+[vkdt] BC emulation active, 16 shaders loaded from /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders
+=======================================================
+    vkmark 2025.01
+=======================================================
+    Vendor ID:      0x13B5
+    Device ID:      0x90930010
+    Device Name:    Mali-G57 MC2
+    Driver Version: 159387648
+    Device UUID:    be4e8377fff214c523df8e8d4ac717d1
+=======================================================
+[vertex] device-local=true: FPS: 90 FrameTime: 11.111 ms
+[vertex] device-local=false: FPS: 90 FrameTime: 11.111 ms
+[texture] anisotropy=0: FPS: 90 FrameTime: 11.111 ms
+[texture] anisotropy=16: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=gouraud: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=blinn-phong-inf: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=phong: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=cel: FPS: 90 FrameTime: 11.111 ms
+[effect2d] kernel=edge: FPS: 90 FrameTime: 11.111 ms
+[effect2d] kernel=blur: FPS: 90 FrameTime: 11.111 ms
+[desktop] <default>: FPS: 90 FrameTime: 11.111 ms
+[cube] <default>: FPS: 90 FrameTime: 11.111 ms
+[clear] <default>: FPS: 90 FrameTime: 11.111 ms
+=======================================================
+                                   vkmark Score: 90
+=======================================================
+
+##### glxinfo (12:13:26)
+exit=0
+name of display: :1
+display: :1  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: ARM (0x13b5)
+    Device: Mali-G57 MC2 (0xffffffff)
+    Version: 1.38.1
+    Accelerated: yes
+    Video memory: 7500MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 3.2
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 2501 MB, largest block: 2501 MB
+    VBO free aux. memory - total: 0 MB, largest block: 0 MB
+    Texture free memory - total: 2501 MB, largest block: 2501 MB
+    Texture free aux. memory - total: 0 MB, largest block: 0 MB
+    Renderbuffer free memory - total: 2501 MB, largest block: 2501 MB
+    Renderbuffer free aux. memory - total: 0 MB, largest block: 0 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 7500 MB
+    Total available memory: 7500 MB
+    Currently available dedicated video memory: 2501 MB
+OpenGL vendor string: ARM
+OpenGL renderer string: Mali-G57 MC2
+OpenGL core profile version string: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: forward-compatible
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL shading language version string: 1.20
+
+OpenGL ES profile version string: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
+
+##### eglinfo (12:13:26)
+exit=1
+
+Surfaceless platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+Device platform:
+Device #0:
+
+Platform Device platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+
+##### glxgears (12:13:26)
+exit=1
+X Error of failed request:  BadMatch (invalid parameter attributes)
+  Major opcode of failed request:  146 ()
+  Minor opcode of failed request:  1
+  Serial number of failed request:  28
+  Current serial number in output stream:  28
+
+##### glmark2 (12:13:27)
+exit=1
+[texture] texture-filter=nearest: FPS: 537 FrameTime: 1.863 ms
+[texture] texture-filter=linear: FPS: 538 FrameTime: 1.859 ms
+[texture] texture-filter=mipmap: FPS: 544 FrameTime: 1.841 ms
+[shading] shading=gouraud: FPS: 468 FrameTime: 2.138 ms
+[shading] shading=blinn-phong-inf: FPS: 528 FrameTime: 1.894 ms
+[shading] shading=phong: FPS: 538 FrameTime: 1.861 ms
+[shading] shading=cel: FPS: 544 FrameTime: 1.839 ms
+[bump] bump-render=high-poly: FPS: 503 FrameTime: 1.992 ms
+[bump] bump-render=normals: FPS: 521 FrameTime: 1.922 ms
+[bump] bump-render=height: FPS: 462 FrameTime: 2.167 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 566 FrameTime: 1.768 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 553 FrameTime: 1.810 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 541 FrameTime: 1.850 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 490 FrameTime: 2.042 ms
+[desktop] effect=shadow:windows=4: FPS: 550 FrameTime: 1.820 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 247 FrameTime: 4.052 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 258 FrameTime: 3.891 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 405 FrameTime: 2.474 ms
+[ideas] speed=duration: FPS: 522 FrameTime: 1.916 ms
+[jellyfish] <default>: FPS: 523 FrameTime: 1.913 ms
+[terrain] <default>: FPS: 128 FrameTime: 7.840 ms
+[shadow] <default>: FPS: 521 FrameTime: 1.922 ms
+[refract] <default>: FPS: 189 FrameTime: 5.309 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 535 FrameTime: 1.870 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 542 FrameTime: 1.848 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 543 FrameTime: 1.844 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 535 FrameTime: 1.869 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 534 FrameTime: 1.874 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 528 FrameTime: 1.894 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 534 FrameTime: 1.873 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 541 FrameTime: 1.849 ms
+=======================================================
+                                  glmark2 Score: 484 
+=======================================================
+X Error of failed request:  BadWindow (invalid Window parameter)
+  Major opcode of failed request:  146 ()
+  Minor opcode of failed request:  1
+  Resource id in failed request:  0x200002
+  Serial number of failed request:  160764
+  Current serial number in output stream:  160765
+
+##### glmark2-es2 (12:19:00)
+exit=0
+    GL_VERSION:     OpenGL ES 3.2 v1.r38p1
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 448 FrameTime: 2.236 ms
+[build] use-vbo=true: FPS: 472 FrameTime: 2.120 ms
+[texture] texture-filter=nearest: FPS: 465 FrameTime: 2.153 ms
+[texture] texture-filter=linear: FPS: 464 FrameTime: 2.159 ms
+[texture] texture-filter=mipmap: FPS: 378 FrameTime: 2.649 ms
+[shading] shading=gouraud: FPS: 382 FrameTime: 2.624 ms
+[shading] shading=blinn-phong-inf: FPS: 384 FrameTime: 2.609 ms
+[shading] shading=phong: FPS: 367 FrameTime: 2.731 ms
+[shading] shading=cel: FPS: 400 FrameTime: 2.504 ms
+[bump] bump-render=high-poly: FPS: 448 FrameTime: 2.233 ms
+[bump] bump-render=normals: FPS: 470 FrameTime: 2.129 ms
+[bump] bump-render=height: FPS: 394 FrameTime: 2.543 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 395 FrameTime: 2.532 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 493 FrameTime: 2.030 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 409 FrameTime: 2.447 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 380 FrameTime: 2.633 ms
+[desktop] effect=shadow:windows=4: FPS: 383 FrameTime: 2.612 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 166 FrameTime: 6.035 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 153 FrameTime: 6.553 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 338 FrameTime: 2.959 ms
+[ideas] speed=duration: FPS: 338 FrameTime: 2.964 ms
+[jellyfish] <default>: FPS: 500 FrameTime: 2.003 ms
+[terrain] <default>: FPS: 152 FrameTime: 6.612 ms
+[shadow] <default>: FPS: 473 FrameTime: 2.116 ms
+[refract] <default>: FPS: 234 FrameTime: 4.282 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 377 FrameTime: 2.658 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 247 FrameTime: 4.057 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 237 FrameTime: 4.232 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 238 FrameTime: 4.203 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 236 FrameTime: 4.246 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 365 FrameTime: 2.745 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 193 FrameTime: 5.190 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 171 FrameTime: 5.850 ms
+=======================================================
+                                  glmark2 Score: 349 
+=======================================================
+
+##### done (12:24:34)
+@@@@@ out-vulkaninfo.txt
+[vkdt] BC emulation active, 16 shaders loaded from /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders
+==========
+VULKANINFO
+==========
+
+Vulkan Instance Version: 1.3.219
+
+
+Instance Extensions: count = 16
+-------------------------------
+VK_EXT_debug_report                    : extension revision 10
+VK_EXT_debug_utils                     : extension revision 2
+VK_EXT_headless_surface                : extension revision 1
+VK_EXT_surface_maintenance1            : extension revision 1
+VK_EXT_tooling_info                    : extension revision 1
+VK_KHR_android_surface                 : extension revision 6
+VK_KHR_device_group_creation           : extension revision 1
+VK_KHR_external_fence_capabilities     : extension revision 1
+VK_KHR_external_memory_capabilities    : extension revision 1
+VK_KHR_external_semaphore_capabilities : extension revision 1
+VK_KHR_get_physical_device_properties2 : extension revision 2
+VK_KHR_get_surface_capabilities2       : extension revision 1
+VK_KHR_surface                         : extension revision 25
+VK_KHR_surface_maintenance1            : extension revision 1
+VK_KHR_wayland_surface                 : extension revision 6
+VK_KHR_xcb_surface                     : extension revision 6
+
+Instance Layers:
+----------------
+
+Devices:
+========
+GPU0:
+	apiVersion         = 1.3.219
+	driverVersion      = 38.1.0
+	vendorID           = 0x13b5
+	deviceID           = 0x90930010
+	deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU
+	deviceName         = Mali-G57 MC2
+	driverID           = DRIVER_ID_ARM_PROPRIETARY
+	driverName         = Mali-G57 MC2
+	driverInfo         = v1.r38p1-01eac0.51dbefa0fd07f79a7a6805f21ef15c50
+	conformanceVersion = 1.3.1.0
+	deviceUUID         = 10009390-0100-0000-0000-000000000000
+	driverUUID         = 27fd6190-40d3-e83c-209f-6fb8af100a4d
+@@@@@ out-vkcube.txt
+Selected GPU 0: Mali-G57 MC2, type: IntegratedGpu, apiVersion: 4206811 (1.3.219), driverVersion: 159387648 (38.1.0) 
+[vkdt] BC emulation active, 16 shaders loaded from /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders
+@@@@@ out-vkmark.txt
+[vkdt] BC emulation active, 16 shaders loaded from /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders
+=======================================================
+    vkmark 2025.01
+=======================================================
+    Vendor ID:      0x13B5
+    Device ID:      0x90930010
+    Device Name:    Mali-G57 MC2
+    Driver Version: 159387648
+    Device UUID:    be4e8377fff214c523df8e8d4ac717d1
+=======================================================
+[vertex] device-local=true: FPS: 90 FrameTime: 11.111 ms
+[vertex] device-local=false: FPS: 90 FrameTime: 11.111 ms
+[texture] anisotropy=0: FPS: 90 FrameTime: 11.111 ms
+[texture] anisotropy=16: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=gouraud: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=blinn-phong-inf: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=phong: FPS: 90 FrameTime: 11.111 ms
+[shading] shading=cel: FPS: 90 FrameTime: 11.111 ms
+[effect2d] kernel=edge: FPS: 90 FrameTime: 11.111 ms
+[effect2d] kernel=blur: FPS: 90 FrameTime: 11.111 ms
+[desktop] <default>: FPS: 90 FrameTime: 11.111 ms
+[cube] <default>: FPS: 90 FrameTime: 11.111 ms
+[clear] <default>: FPS: 90 FrameTime: 11.111 ms
+=======================================================
+                                   vkmark Score: 90
+=======================================================
+@@@@@ out-glxinfo.txt
+name of display: :1
+display: :1  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: ARM (0x13b5)
+    Device: Mali-G57 MC2 (0xffffffff)
+    Version: 1.38.1
+    Accelerated: yes
+    Video memory: 7500MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 3.2
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 2501 MB, largest block: 2501 MB
+    VBO free aux. memory - total: 0 MB, largest block: 0 MB
+    Texture free memory - total: 2501 MB, largest block: 2501 MB
+    Texture free aux. memory - total: 0 MB, largest block: 0 MB
+    Renderbuffer free memory - total: 2501 MB, largest block: 2501 MB
+    Renderbuffer free aux. memory - total: 0 MB, largest block: 0 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 7500 MB
+    Total available memory: 7500 MB
+    Currently available dedicated video memory: 2501 MB
+OpenGL vendor string: ARM
+OpenGL renderer string: Mali-G57 MC2
+OpenGL core profile version string: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: forward-compatible
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL shading language version string: 1.20
+
+OpenGL ES profile version string: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
+@@@@@ out-eglinfo.txt
+Android platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL_ES
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+GBM platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+Wayland platform:
+eglinfo: eglInitialize failed
+
+X11 platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+Surfaceless platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+Device platform:
+Device #0:
+
+Platform Device platform:
+EGL API version: 1.4
+EGL vendor string: ARM
+EGL version string: 1.4 Valhall-"r38p1-01eac0"
+EGL client APIs: OpenGL OpenGL_ES OpenVG
+OpenGL core profile vendor: ARM
+OpenGL core profile renderer: Mali-G57 MC2
+OpenGL core profile version: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version: 4.60
+OpenGL compatibility profile vendor: ARM
+OpenGL compatibility profile renderer: Mali-G57 MC2
+OpenGL compatibility profile version: 3.2 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL compatibility profile shading language version: 1.50
+OpenGL ES profile vendor: ARM
+OpenGL ES profile renderer: Mali-G57 MC2
+OpenGL ES profile version: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version: OpenGL ES GLSL ES 3.20
+
+@@@@@ out-glxgears.txt
+X Error of failed request:  BadMatch (invalid parameter attributes)
+  Major opcode of failed request:  146 ()
+  Minor opcode of failed request:  1
+  Serial number of failed request:  28
+  Current serial number in output stream:  28
+@@@@@ out-glmark2.txt
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 522 FrameTime: 1.918 ms
+[build] use-vbo=true: FPS: 546 FrameTime: 1.833 ms
+[texture] texture-filter=nearest: FPS: 537 FrameTime: 1.863 ms
+[texture] texture-filter=linear: FPS: 538 FrameTime: 1.859 ms
+[texture] texture-filter=mipmap: FPS: 544 FrameTime: 1.841 ms
+[shading] shading=gouraud: FPS: 468 FrameTime: 2.138 ms
+[shading] shading=blinn-phong-inf: FPS: 528 FrameTime: 1.894 ms
+[shading] shading=phong: FPS: 538 FrameTime: 1.861 ms
+[shading] shading=cel: FPS: 544 FrameTime: 1.839 ms
+[bump] bump-render=high-poly: FPS: 503 FrameTime: 1.992 ms
+[bump] bump-render=normals: FPS: 521 FrameTime: 1.922 ms
+[bump] bump-render=height: FPS: 462 FrameTime: 2.167 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 566 FrameTime: 1.768 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 553 FrameTime: 1.810 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 541 FrameTime: 1.850 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 490 FrameTime: 2.042 ms
+[desktop] effect=shadow:windows=4: FPS: 550 FrameTime: 1.820 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 247 FrameTime: 4.052 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 258 FrameTime: 3.891 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 405 FrameTime: 2.474 ms
+[ideas] speed=duration: FPS: 522 FrameTime: 1.916 ms
+[jellyfish] <default>: FPS: 523 FrameTime: 1.913 ms
+[terrain] <default>: FPS: 128 FrameTime: 7.840 ms
+[shadow] <default>: FPS: 521 FrameTime: 1.922 ms
+[refract] <default>: FPS: 189 FrameTime: 5.309 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 535 FrameTime: 1.870 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 542 FrameTime: 1.848 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 543 FrameTime: 1.844 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 535 FrameTime: 1.869 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 534 FrameTime: 1.874 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 528 FrameTime: 1.894 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 534 FrameTime: 1.873 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 541 FrameTime: 1.849 ms
+=======================================================
+                                  glmark2 Score: 484 
+=======================================================
+X Error of failed request:  BadWindow (invalid Window parameter)
+  Major opcode of failed request:  146 ()
+  Minor opcode of failed request:  1
+  Resource id in failed request:  0x200002
+  Serial number of failed request:  160764
+  Current serial number in output stream:  160765
+@@@@@ out-glmark2-es2.txt
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     OpenGL ES 3.2 v1.r38p1
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 448 FrameTime: 2.236 ms
+[build] use-vbo=true: FPS: 472 FrameTime: 2.120 ms
+[texture] texture-filter=nearest: FPS: 465 FrameTime: 2.153 ms
+[texture] texture-filter=linear: FPS: 464 FrameTime: 2.159 ms
+[texture] texture-filter=mipmap: FPS: 378 FrameTime: 2.649 ms
+[shading] shading=gouraud: FPS: 382 FrameTime: 2.624 ms
+[shading] shading=blinn-phong-inf: FPS: 384 FrameTime: 2.609 ms
+[shading] shading=phong: FPS: 367 FrameTime: 2.731 ms
+[shading] shading=cel: FPS: 400 FrameTime: 2.504 ms
+[bump] bump-render=high-poly: FPS: 448 FrameTime: 2.233 ms
+[bump] bump-render=normals: FPS: 470 FrameTime: 2.129 ms
+[bump] bump-render=height: FPS: 394 FrameTime: 2.543 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 395 FrameTime: 2.532 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 493 FrameTime: 2.030 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 409 FrameTime: 2.447 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 380 FrameTime: 2.633 ms
+[desktop] effect=shadow:windows=4: FPS: 383 FrameTime: 2.612 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 166 FrameTime: 6.035 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 153 FrameTime: 6.553 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 338 FrameTime: 2.959 ms
+[ideas] speed=duration: FPS: 338 FrameTime: 2.964 ms
+[jellyfish] <default>: FPS: 500 FrameTime: 2.003 ms
+[terrain] <default>: FPS: 152 FrameTime: 6.612 ms
+[shadow] <default>: FPS: 473 FrameTime: 2.116 ms
+[refract] <default>: FPS: 234 FrameTime: 4.282 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 377 FrameTime: 2.658 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 247 FrameTime: 4.057 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 237 FrameTime: 4.232 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 238 FrameTime: 4.203 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 236 FrameTime: 4.246 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 365 FrameTime: 2.745 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 193 FrameTime: 5.190 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 171 FrameTime: 5.850 ms
+=======================================================
+                                  glmark2 Score: 349 
+=======================================================
+@@@@@ x11.log
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"
+"The XKEYBOARD keymap compiler (xkbcomp) reports:"
+"> "Warning:          Could not resolve keysym XF86AudioBassBoost
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOn
+"> "Warning:          Could not resolve keysym XF86ElectronicPrivacyScreenOff
+"> "Warning:          Could not resolve keysym XF86ActionOnSelection
+"> "Warning:          Could not resolve keysym XF86ContextualInsert
+"> "Warning:          Could not resolve keysym XF86ContextualQuery
+"Errors from xkbcomp are not fatal to the X server"

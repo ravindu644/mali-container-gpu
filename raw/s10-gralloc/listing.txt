@@ -1,0 +1,38 @@
+android.hardware.gnss.measurement_corrections@1.0.so
+android.hardware.gnss.measurement_corrections@1.1.so
+android.hardware.graphics.allocator-V1-ndk.so
+android.hidl.allocator@1.0.so
+framework-permission-aidl-cpp.so
+lib_SoundAlive_3DPosition_ver202.so
+libaudioclient_aidl_conversion.so
+libaudiofoundation.so
+libbluetooth_a2dpsink_session.so
+libcodecsolutionhelper_vendor.so
+libexynosgraphicbuffer.so
+libhypermotion_core.so
+libhypermotion_interface.so
+libion_exynos.so
+libsaiv_BeautySolutionVideo.so
+libsehbluetooth_audio_session.so
+libsoft_attestation_cert.so
+libspeakercalibration.so
+libstagefright_foundation_vendor.so
+libwsmd_functions.so
+shared-file-region-aidl-cpp.so
+vintf-codecsolution-V2-ndk_platform.so
+android.hardware.graphics.mapper@2.0-impl-2.1.so
+gralloc.default.so
+gralloc.exynos9820.so
+android.hardware.graphics.allocator@2.0-service
+android.hardware.graphics.composer@2.2-service
+samsung/r12sxxx/r12s:15/AP3A.240905.015.A2/S721BXXS7BYH1:user/release-keys
+samsung/beyondxxx/beyondx:12/SP1A.210812.016/G977BXXSEHWC1:user/release-keys
+DM,FC Y android.hardware.graphics.allocator@2.0::IAllocator/default                                   0/4        771    
+DC,FM Y android.hidl.allocator@1.0::IAllocator/ashmem                                                 0/1        764    
+FC    ? android.hardware.graphics.allocator@2.0::IAllocator/default                                   N/A        771    771
+DM,FC ? android.hardware.graphics.mapper@2.1::IMapper/default                                         N/A        N/A    772 803 863 963 1353 1827 2468 5057 5109 8276 32291
+DC,FM ? android.hidl.memory@1.0::IMapper/ashmem                                                       N/A        852    852
+X     ? android.hardware.graphics.allocator@2.0::I*/* (/vendor/lib/hw/)            N/A        N/A    
+X     ? android.hardware.graphics.allocator@2.0::I*/* (/vendor/lib64/hw/)          N/A        N/A    771
+X     ? android.hardware.graphics.mapper@2.0::I*/* (/vendor/lib/hw/) (-2.1)        N/A        N/A    803
+X     ? android.hardware.graphics.mapper@2.0::I*/* (/vendor/lib64/hw/) (-2.1)      N/A        N/A    754 772 863 963 1069 1353 1763 1827 1848 1888 1971 2120 2150 2187 2200 2214 2235 2250 2419 2468 2680 2732 2801 2823 3004 3025 4609 4644 4817 4861 4882 4937 4977 5057 5109 5171 5238 5629 6063 6331 8276 8820 10242 12050 12257 12789 12846 13683 13985 14775 15766 16186 18189 18196 18247 18313 18812 19326 19333 19387 19432 19468 19501 19521 19544 19590 19664 19732 19756 19783 19796 19846 19928 20306 28439 28492 28511 32291

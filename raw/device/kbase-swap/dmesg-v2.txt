@@ -1,0 +1,18 @@
+[  174.345155] remove_proc_entry: removing non-empty directory '/proc/mtk_mali', leaking at least 'logbuf_regular'
+[  174.345408] mali_kbase_mt6835(OE-)
+[  174.345977] mtk_common_device_term+0xd4/0x15c [mali_kbase_mt6835]
+[  174.346202] kbase_platform_device_remove+0x54/0xe4 [mali_kbase_mt6835]
+[  174.346433] cleanup_module+0x1c/0xbc [mali_kbase_mt6835]
+[  174.522171] mali 13000000.mali: Kernel DDK version r38p1-01eac0
+[  174.522211] mali 13000000.mali: GPU PM Callback - Initialize Done
+[  174.523145] mali 13000000.mali: @mtk_logbuffer_init: Reserved memory region: phys=0x0 size=0x0 virt=0x0
+[  174.523582] mali 13000000.mali: @mtk_logbuffer_init_internal: name='logbuf_regular' entries=0x000000005caceb11 size=1572864 is_circular=1 rmem_virt=0x0000000000000000 rmem_size=0 fallback=1
+[  174.523716] mali 13000000.mali: @mtk_logbuffer_init_internal: name='logbuf_exception' entries=0x00000000be6dba0c size=524288 is_circular=0 rmem_virt=0x0000000000000000 rmem_size=4293394432 fallback=1
+[  174.540860] mali 13000000.mali: GPU identified as 0x3 arch 9.0.9 r0p1 status 0
+[  174.542164] mali 13000000.mali: No priority control manager is configured
+[  174.542191] mali 13000000.mali: No memory group manager is configured
+[  174.543807] mali 13000000.mali: GPU soft reset completed
+[  174.551328] mali_kbase_mt6835(OE)
+[  174.553621] [last unloaded: mali_kbase_mt6835]
+[  174.553960] kbase_platform_device_probe+0x198/0x218 [mali_kbase_mt6835]
+[  174.555463] mali 13000000.mali: Probed as mali0

@@ -1,0 +1,371 @@
+== 1797625438
+31475 26.6 surfaceflinger
+14326 23.3 kwin_wayland
+31470 16.6 android.hardware.graphics.composer@3.1-service
+14671  6.6 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625443
+31475 10.0 surfaceflinger
+14671  3.3 plasmashell
+31470  3.3 android.hardware.graphics.composer@3.1-service
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625448
+14671  6.8 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625453
+14671  3.3 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625458
+31475 10.0 surfaceflinger
+14671  3.3 plasmashell
+31470  3.3 android.hardware.graphics.composer@3.1-service
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625462
+14671  3.4 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625467
+14671  3.4 plasmashell
+31475  3.4 surfaceflinger
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625472
+14326 53.3 kwin_wayland
+31470 36.6 android.hardware.graphics.composer@3.1-service
+14671 33.3 plasmashell
+31475 30.0 surfaceflinger
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625477
+31470 50.0 android.hardware.graphics.composer@3.1-service
+14326 46.6 kwin_wayland
+31475 36.6 surfaceflinger
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625482
+31475 40.0 surfaceflinger
+14326 36.6 kwin_wayland
+31470 36.6 android.hardware.graphics.composer@3.1-service
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625486
+31470 40.0 android.hardware.graphics.composer@3.1-service
+14326 36.6 kwin_wayland
+31475 36.6 surfaceflinger
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625491
+31470 46.6 android.hardware.graphics.composer@3.1-service
+14326 40.0 kwin_wayland
+31475 33.3 surfaceflinger
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625496
+31475 20.0 surfaceflinger
+31470  6.6 android.hardware.graphics.composer@3.1-service
+14671  3.3 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625501
+14671  6.6 plasmashell
+31475  3.3 surfaceflinger
+31470  3.3 android.hardware.graphics.composer@3.1-service
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625506
+14671  3.4 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625511
+14671  6.6 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625515
+31475 17.2 surfaceflinger
+14671  3.4 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625520
+31470 53.3 android.hardware.graphics.composer@3.1-service
+14326 36.6 kwin_wayland
+31475 36.6 surfaceflinger
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625525
+31475 23.3 surfaceflinger
+31470 16.6 android.hardware.graphics.composer@3.1-service
+14326 13.3 kwin_wayland
+14671  0.0 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625530
+14671  6.8 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625535
+31475 30.0 surfaceflinger
+31470 23.3 android.hardware.graphics.composer@3.1-service
+14326 13.3 kwin_wayland
+14671  6.6 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625539
+31470 43.3 android.hardware.graphics.composer@3.1-service
+14326 40.0 kwin_wayland
+31475 36.6 surfaceflinger
+14671  0.0 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625544
+31475 40.0 surfaceflinger
+31470 40.0 android.hardware.graphics.composer@3.1-service
+14326 36.6 kwin_wayland
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625549
+31475 10.0 surfaceflinger
+14671  6.6 plasmashell
+31470  6.6 android.hardware.graphics.composer@3.1-service
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625554
+14326 51.7 kwin_wayland
+31475 31.0 surfaceflinger
+31470 31.0 android.hardware.graphics.composer@3.1-service
+14671  3.4 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625558
+31470 40.0 android.hardware.graphics.composer@3.1-service
+14671 33.3 plasmashell
+31475 33.3 surfaceflinger
+14326 30.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625563
+14671 64.5 plasmashell
+14326 48.3 kwin_wayland
+31470 32.2 android.hardware.graphics.composer@3.1-service
+31475 29.0 surfaceflinger
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625568
+14671  103 plasmashell
+14326 30.0 kwin_wayland
+31475 30.0 surfaceflinger
+31470 26.6 android.hardware.graphics.composer@3.1-service
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625573
+31475 13.7 surfaceflinger
+31470  6.8 android.hardware.graphics.composer@3.1-service
+14671  3.4 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625578
+14326 36.6 kwin_wayland
+31470 36.6 android.hardware.graphics.composer@3.1-service
+31475 30.0 surfaceflinger
+14671 26.6 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625582
+14671 33.3 plasmashell
+14326 33.3 kwin_wayland
+31475 30.0 surfaceflinger
+31470 26.6 android.hardware.graphics.composer@3.1-service
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625587
+14671 73.3 plasmashell
+31470 43.3 android.hardware.graphics.composer@3.1-service
+14326 40.0 kwin_wayland
+31475 36.6 surfaceflinger
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625592
+14671  6.6 plasmashell
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31475  0.0 surfaceflinger
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625597
+14326 60.0 kwin_wayland
+31475 20.0 surfaceflinger
+31470 20.0 android.hardware.graphics.composer@3.1-service
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625602
+14326 50.0 kwin_wayland
+31475 23.3 surfaceflinger
+31470 23.3 android.hardware.graphics.composer@3.1-service
+14671  6.6 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625606
+14326 50.0 kwin_wayland
+31470 23.3 android.hardware.graphics.composer@3.1-service
+31475 20.0 surfaceflinger
+14671  6.6 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625611
+31475 13.3 surfaceflinger
+14326 10.0 kwin_wayland
+31470  6.6 android.hardware.graphics.composer@3.1-service
+14671  3.3 plasmashell
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625616
+31475 13.3 surfaceflinger
+14671  3.3 plasmashell
+14326  3.3 kwin_wayland
+31470  3.3 android.hardware.graphics.composer@3.1-service
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625621
+14326 13.7 kwin_wayland
+14671  6.8 plasmashell
+31475  3.4 surfaceflinger
+31470  3.4 android.hardware.graphics.composer@3.1-service
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625626
+19106 90.0 firefox-esr
+14671 60.0 plasmashell
+14326 50.0 kwin_wayland
+31470 26.6 android.hardware.graphics.composer@3.1-service
+31475 23.3 surfaceflinger
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625631
+19106  148 firefox-esr
+31475 16.1 surfaceflinger
+31470 16.1 android.hardware.graphics.composer@3.1-service
+14326  9.6 kwin_wayland
+14671  3.2 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625635
+19106 57.5 firefox-esr
+14326 27.2 kwin_wayland
+31475 24.2 surfaceflinger
+31470 18.1 android.hardware.graphics.composer@3.1-service
+14671 12.1 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625640
+19106  9.6 firefox-esr
+14671  3.2 plasmashell
+31475  3.2 surfaceflinger
+19192  0.0 firefox-esr
+14326  0.0 kwin_wayland
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+31470  0.0 android.hardware.graphics.composer@3.1-service
+== 1797625645
+31470 56.2 android.hardware.graphics.composer@3.1-service
+31475 40.6 surfaceflinger
+14326 37.5 kwin_wayland
+19106 15.6 firefox-esr
+14671  3.1 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625650
+19106  214 firefox-esr
+14326 50.0 kwin_wayland
+31470 32.3 android.hardware.graphics.composer@3.1-service
+31475 29.4 surfaceflinger
+14671  5.8 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625655
+19106  214 firefox-esr
+14326 47.0 kwin_wayland
+31475 29.4 surfaceflinger
+31470 29.4 android.hardware.graphics.composer@3.1-service
+14671 11.7 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625660
+19106 51.5 firefox-esr
+31470 45.4 android.hardware.graphics.composer@3.1-service
+14326 36.3 kwin_wayland
+31475 30.3 surfaceflinger
+14671  3.0 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625664
+19106  157 firefox-esr
+14326 36.3 kwin_wayland
+31470 33.3 android.hardware.graphics.composer@3.1-service
+31475 27.2 surfaceflinger
+14671  3.0 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625669
+19106  130 firefox-esr
+14326 50.0 kwin_wayland
+31470 43.3 android.hardware.graphics.composer@3.1-service
+31475 33.3 surfaceflinger
+14671  6.6 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797625674
+19106  131 firefox-esr
+31470 46.8 android.hardware.graphics.composer@3.1-service
+14326 43.7 kwin_wayland
+31475 37.5 surfaceflinger
+14671  3.1 plasmashell
+19192  0.0 firefox-esr
+14325  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence

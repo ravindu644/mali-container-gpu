@@ -1,0 +1,247 @@
+@@@@@ bench.log
+
+##### glxinfo (07:17:09)
+exit=0
+name of display: :1
+display: :1  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: ARM (0x13b5)
+    Device: Mali-G57 MC2 (0xffffffff)
+    Version: 1.38.1
+    Accelerated: yes
+    Video memory: 7500MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 3.2
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+Memory info (GL_ATI_meminfo):
+    VBO free memory - total: 2873 MB, largest block: 2873 MB
+    VBO free aux. memory - total: 0 MB, largest block: 0 MB
+    Texture free memory - total: 2873 MB, largest block: 2873 MB
+    Texture free aux. memory - total: 0 MB, largest block: 0 MB
+    Renderbuffer free memory - total: 2873 MB, largest block: 2873 MB
+    Renderbuffer free aux. memory - total: 0 MB, largest block: 0 MB
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 7500 MB
+    Total available memory: 7500 MB
+    Currently available dedicated video memory: 2873 MB
+OpenGL vendor string: ARM
+OpenGL renderer string: Mali-G57 MC2
+OpenGL core profile version string: 4.6 (Core Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: forward-compatible
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+OpenGL shading language version string: 1.20
+
+OpenGL ES profile version string: OpenGL ES 3.2 v1.r38p1
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
+
+##### glxgears (07:17:09)
+exit=124
+2037 frames in 5.0 seconds = 407.291 FPS
+1698 frames in 5.0 seconds = 339.484 FPS
+1711 frames in 5.0 seconds = 342.159 FPS
+1713 frames in 5.0 seconds = 342.574 FPS
+
+##### glmark2 (07:17:34)
+exit=0
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 532 FrameTime: 1.882 ms
+[build] use-vbo=true: FPS: 554 FrameTime: 1.808 ms
+[texture] texture-filter=nearest: FPS: 551 FrameTime: 1.816 ms
+[texture] texture-filter=linear: FPS: 537 FrameTime: 1.863 ms
+[texture] texture-filter=mipmap: FPS: 545 FrameTime: 1.838 ms
+[shading] shading=gouraud: FPS: 544 FrameTime: 1.838 ms
+[shading] shading=blinn-phong-inf: FPS: 548 FrameTime: 1.828 ms
+[shading] shading=phong: FPS: 546 FrameTime: 1.834 ms
+[shading] shading=cel: FPS: 546 FrameTime: 1.833 ms
+[bump] bump-render=high-poly: FPS: 512 FrameTime: 1.957 ms
+[bump] bump-render=normals: FPS: 559 FrameTime: 1.792 ms
+[bump] bump-render=height: FPS: 563 FrameTime: 1.777 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 569 FrameTime: 1.760 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 564 FrameTime: 1.774 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 552 FrameTime: 1.812 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 500 FrameTime: 2.003 ms
+[desktop] effect=shadow:windows=4: FPS: 537 FrameTime: 1.863 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 294 FrameTime: 3.402 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 269 FrameTime: 3.722 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 377 FrameTime: 2.655 ms
+[ideas] speed=duration: FPS: 528 FrameTime: 1.897 ms
+[jellyfish] <default>: FPS: 523 FrameTime: 1.915 ms
+[terrain] <default>: FPS: 126 FrameTime: 7.976 ms
+[shadow] <default>: FPS: 514 FrameTime: 1.948 ms
+[refract] <default>: FPS: 196 FrameTime: 5.114 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 522 FrameTime: 1.916 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 544 FrameTime: 1.840 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 546 FrameTime: 1.834 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 545 FrameTime: 1.838 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 540 FrameTime: 1.854 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 545 FrameTime: 1.838 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 544 FrameTime: 1.838 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 546 FrameTime: 1.832 ms
+=======================================================
+                                  glmark2 Score: 496 
+=======================================================
+
+##### glmark2-es2 (07:23:07)
+exit=0
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     OpenGL ES 3.2 v1.r38p1
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 458 FrameTime: 2.187 ms
+[build] use-vbo=true: FPS: 371 FrameTime: 2.701 ms
+[texture] texture-filter=nearest: FPS: 367 FrameTime: 2.729 ms
+[texture] texture-filter=linear: FPS: 466 FrameTime: 2.149 ms
+[texture] texture-filter=mipmap: FPS: 465 FrameTime: 2.153 ms
+[shading] shading=gouraud: FPS: 469 FrameTime: 2.134 ms
+[shading] shading=blinn-phong-inf: FPS: 470 FrameTime: 2.131 ms
+[shading] shading=phong: FPS: 467 FrameTime: 2.142 ms
+[shading] shading=cel: FPS: 473 FrameTime: 2.114 ms
+[bump] bump-render=high-poly: FPS: 451 FrameTime: 2.220 ms
+[bump] bump-render=normals: FPS: 476 FrameTime: 2.104 ms
+[bump] bump-render=height: FPS: 474 FrameTime: 2.110 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 482 FrameTime: 2.078 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 466 FrameTime: 2.147 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 459 FrameTime: 2.183 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 467 FrameTime: 2.143 ms
+[desktop] effect=shadow:windows=4: FPS: 463 FrameTime: 2.161 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 208 FrameTime: 4.811 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 191 FrameTime: 5.241 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 332 FrameTime: 3.018 ms
+[ideas] speed=duration: FPS: 429 FrameTime: 2.331 ms
+[jellyfish] <default>: FPS: 454 FrameTime: 2.203 ms
+[terrain] <default>: FPS: 132 FrameTime: 7.617 ms
+[shadow] <default>: FPS: 461 FrameTime: 2.171 ms
+[refract] <default>: FPS: 210 FrameTime: 4.767 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 462 FrameTime: 2.168 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 453 FrameTime: 2.210 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 456 FrameTime: 2.195 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 465 FrameTime: 2.152 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 464 FrameTime: 2.156 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 461 FrameTime: 2.174 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 459 FrameTime: 2.179 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 461 FrameTime: 2.173 ms
+=======================================================
+                                  glmark2 Score: 418 
+=======================================================
+@@@@@ out-glxgears.txt
+2037 frames in 5.0 seconds = 407.291 FPS
+1698 frames in 5.0 seconds = 339.484 FPS
+1711 frames in 5.0 seconds = 342.159 FPS
+1713 frames in 5.0 seconds = 342.574 FPS
+@@@@@ out-glmark2.txt
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     2.1 (Compatibility Profile) (OpenGL ES 3.2 v1.r38p1)
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 532 FrameTime: 1.882 ms
+[build] use-vbo=true: FPS: 554 FrameTime: 1.808 ms
+[texture] texture-filter=nearest: FPS: 551 FrameTime: 1.816 ms
+[texture] texture-filter=linear: FPS: 537 FrameTime: 1.863 ms
+[texture] texture-filter=mipmap: FPS: 545 FrameTime: 1.838 ms
+[shading] shading=gouraud: FPS: 544 FrameTime: 1.838 ms
+[shading] shading=blinn-phong-inf: FPS: 548 FrameTime: 1.828 ms
+[shading] shading=phong: FPS: 546 FrameTime: 1.834 ms
+[shading] shading=cel: FPS: 546 FrameTime: 1.833 ms
+[bump] bump-render=high-poly: FPS: 512 FrameTime: 1.957 ms
+[bump] bump-render=normals: FPS: 559 FrameTime: 1.792 ms
+[bump] bump-render=height: FPS: 563 FrameTime: 1.777 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 569 FrameTime: 1.760 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 564 FrameTime: 1.774 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 552 FrameTime: 1.812 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 500 FrameTime: 2.003 ms
+[desktop] effect=shadow:windows=4: FPS: 537 FrameTime: 1.863 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 294 FrameTime: 3.402 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 269 FrameTime: 3.722 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 377 FrameTime: 2.655 ms
+[ideas] speed=duration: FPS: 528 FrameTime: 1.897 ms
+[jellyfish] <default>: FPS: 523 FrameTime: 1.915 ms
+[terrain] <default>: FPS: 126 FrameTime: 7.976 ms
+[shadow] <default>: FPS: 514 FrameTime: 1.948 ms
+[refract] <default>: FPS: 196 FrameTime: 5.114 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 522 FrameTime: 1.916 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 544 FrameTime: 1.840 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 546 FrameTime: 1.834 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 545 FrameTime: 1.838 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 540 FrameTime: 1.854 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 545 FrameTime: 1.838 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 544 FrameTime: 1.838 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 546 FrameTime: 1.832 ms
+=======================================================
+                                  glmark2 Score: 496 
+=======================================================
+@@@@@ out-glmark2-es2.txt
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      ARM
+    GL_RENDERER:    Mali-G57 MC2
+    GL_VERSION:     OpenGL ES 3.2 v1.r38p1
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 458 FrameTime: 2.187 ms
+[build] use-vbo=true: FPS: 371 FrameTime: 2.701 ms
+[texture] texture-filter=nearest: FPS: 367 FrameTime: 2.729 ms
+[texture] texture-filter=linear: FPS: 466 FrameTime: 2.149 ms
+[texture] texture-filter=mipmap: FPS: 465 FrameTime: 2.153 ms
+[shading] shading=gouraud: FPS: 469 FrameTime: 2.134 ms
+[shading] shading=blinn-phong-inf: FPS: 470 FrameTime: 2.131 ms
+[shading] shading=phong: FPS: 467 FrameTime: 2.142 ms
+[shading] shading=cel: FPS: 473 FrameTime: 2.114 ms
+[bump] bump-render=high-poly: FPS: 451 FrameTime: 2.220 ms
+[bump] bump-render=normals: FPS: 476 FrameTime: 2.104 ms
+[bump] bump-render=height: FPS: 474 FrameTime: 2.110 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 482 FrameTime: 2.078 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 466 FrameTime: 2.147 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 459 FrameTime: 2.183 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 467 FrameTime: 2.143 ms
+[desktop] effect=shadow:windows=4: FPS: 463 FrameTime: 2.161 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 208 FrameTime: 4.811 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 191 FrameTime: 5.241 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 332 FrameTime: 3.018 ms
+[ideas] speed=duration: FPS: 429 FrameTime: 2.331 ms
+[jellyfish] <default>: FPS: 454 FrameTime: 2.203 ms
+[terrain] <default>: FPS: 132 FrameTime: 7.617 ms
+[shadow] <default>: FPS: 461 FrameTime: 2.171 ms
+[refract] <default>: FPS: 210 FrameTime: 4.767 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 462 FrameTime: 2.168 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 453 FrameTime: 2.210 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 456 FrameTime: 2.195 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 465 FrameTime: 2.152 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 464 FrameTime: 2.156 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 461 FrameTime: 2.174 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 459 FrameTime: 2.179 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 461 FrameTime: 2.173 ms
+=======================================================
+                                  glmark2 Score: 418 
+=======================================================

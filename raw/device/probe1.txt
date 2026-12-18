@@ -1,0 +1,179 @@
+== gpuinfo
+cat: /sys/class/misc/mali0/device/gpuinfo: Permission denied
+cat: /sys/class/misc/mali0/device/uevent: Permission denied
+cat: /sys/class/misc/mali0/device/modalias: Permission denied
+cat: /sys/class/misc/mali0/device/core_mask: Permission denied
+== module
+dbgtop_drm
+drm
+drm_kms_helper
+ged
+gpueb
+mali_kbase_mt6835
+mediatek_drm
+mediatek_drm_gateic
+mediatek_drm_panel_drv
+mtk_gpu_hal
+mtk_gpu_qos
+mtk_gpufreq_mt6835
+mtk_gpufreq_wrapper
+cat: /sys/module/mali_kbase_mt6835/version: Permission denied
+coresize
+drivers
+holders
+initsize
+initstate
+notes
+parameters
+refcnt
+sections
+srcversion
+taint
+uevent
+version
+== lsmod
+mali_kbase_mt6835    1290240  67 
+ged                   405504  2 mtk_swpm_dbg_common_v1,mali_kbase_mt6835
+mtk_gpu_qos            24576  2 mali_kbase_mt6835,ged
+mtk_qos                32768  4 mtk_swpm_dbg_v6835,mtk_swpm,mtk_perf_common,mtk_gpu_qos
+sspm_v3                32768  7 mtk_swpm_core_dbg_v6835,mtk_swpm_mem_dbg_v6835,mtk_swpm_dbg_v6835,mtk_swpm,mali_kbase_mt6835,ged,mtk_qos
+mtk_gpufreq_mt6835     65536  1 ged
+mtk_gpufreq_wrapper    94208  5 thermal_interface,mali_kbase_mt6835,ged,mtk_gpu_qos,mtk_gpufreq_mt6835
+mtk_gpu_hal            57344  8 mtk_swpm_dbg_common_v1,mtk_perf_common,trace_mmstat,mali_kbase_mt6835,ged,mtk_gpu_qos,mtk_gpufreq_mt6835,mtk_gpufreq_wrapper
+gpueb                  61440  3 fhctl,ged,mtk_gpufreq_wrapper
+mtk_bp_thl             24576  1 mtk_gpufreq_wrapper
+== dt
+#cooling-cells
+compatible
+ged-supply
+interrupt-names
+interrupts
+name
+operating-points-v2
+phandle
+reg
+cat: /sys/firmware/devicetree/base/soc/mali@13000000/compatible: Permission denied
+== dri
+ls: /dev/ion: No such file or directory
+/dev/dma_heap:
+total 0
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,  11 2026-11-27 22:35 mtk_2d_fr_region
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,  12 2026-11-27 22:35 mtk_2d_fr_region-aligned
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0         249,   1 2026-11-27 22:35 mtk_mm
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0         249,   3 2026-11-27 22:35 mtk_mm-uncached
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   5 2026-11-27 22:35 mtk_prot_page-uncached
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   9 2026-11-27 22:35 mtk_prot_region
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,  10 2026-11-27 22:35 mtk_prot_region-aligned
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   4 2026-11-27 22:35 mtk_svp_page-uncached
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   7 2026-11-27 22:35 mtk_svp_region
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   8 2026-11-27 22:35 mtk_svp_region-aligned
+crw------- 1 root   root   u:object_r:dmabuf_heap_device:s0                249,  15 2026-11-27 22:35 mtk_tui_region
+crw------- 1 root   root   u:object_r:dmabuf_heap_device:s0                249,  16 2026-11-27 22:35 mtk_tui_region-aligned
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,   6 2026-11-27 22:35 mtk_wfd_page-uncached
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,  13 2026-11-27 22:35 mtk_wfd_region
+cr--r--r-- 1 system system u:object_r:dmabuf_system_secure_heap_device:s0  249,  14 2026-11-27 22:35 mtk_wfd_region-aligned
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0         249,   0 2026-11-27 22:35 system
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0         249,   2 2026-11-27 22:35 system-uncached
+
+/dev/dri:
+total 0
+crw-rw---- 1 system system u:object_r:dri_device:s0  226,   0 2026-11-27 22:35 card0
+card0
+card0-DSI-1
+card0-Writeback-1
+card0-Writeback-2
+version
+cat: /sys/class/drm/card0/device/uevent: Permission denied
+== props
+[debug.graphics.game_default_frame_rate.disabled]: [true]
+[debug.hwui.skia_tracing_enabled]: [false]
+[debug.hwui.skia_use_perfetto_track_events]: [false]
+[debug.renderengine.backend]: [skiagl]
+[debug.renderengine.skia_tracing_enabled]: [false]
+[debug.renderengine.skia_use_perfetto_track_events]: [false]
+[graphics.gpu.profiler.support]: [true]
+[init.svc.gpu]: [running]
+[mdc.singlesku]: [false]
+[ro.hardware.egl]: [meow]
+[ro.hardware.vulkan]: [mali]
+[ro.hwui.use_vulkan]: []
+[ro.opengles.version]: [196610]
+[ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.hal_format]: [0x2b]
+[ro.vendor.arm.egl.configs.r10_g10_b10_a2_32bit_fixed.recordable]: [false]
+[ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.hal_format]: [0x16]
+[ro.vendor.arm.egl.configs.r16_g16_b16_a16_64bit_float.recordable]: [false]
+[ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.hal_format]: [0x4]
+[ro.vendor.arm.egl.configs.r5_g6_b5_a0_16bit_fixed.recordable]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.hal_format]: [0x2]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_fixed.recordable]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_24bit_yuv_special.hal_format]: [0x23]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.hal_format]: [0x2]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a0_32bit_fixed.recordable]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.framebuffer_target]: [false]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.hal_format]: [0x1]
+[ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.recordable]: [true]
+== vendor libs
+/vendor/lib64/egl:
+lrw-r--r-- 1 root root       22 2022-01-01 05:30 libGLES_mali.so -> mt6835/libGLES_mali.so
+-rw-r--r-- 1 root root  2037488 2022-01-01 05:30 libGLES_meow.so
+-rw-r--r-- 1 root root    11272 2022-01-01 05:30 libMEOW_data.so
+-rw-r--r-- 1 root root   726768 2022-01-01 05:30 libMEOW_gift.so
+-rw-r--r-- 1 root root    90960 2022-01-01 05:30 libMEOW_qt.so
+-rw-r--r-- 1 root root   474920 2022-01-01 05:30 libMEOW_trace.so
+lrw-r--r-- 1 root root       60 2022-01-01 05:30 android.hardware.graphics.mapper@4.0-impl-mediatek.so -> mt6835/android.hardware.graphics.mapper@4.0-impl-mediatek.so
+lrw-r--r-- 1 root root       24 2022-01-01 05:30 gralloc.common.so -> mt6835/gralloc.common.so
+-rw-r--r-- 1 root root    20072 2022-01-01 05:30 gralloc.default.so
+lrw-r--r-- 1 root root       21 2022-01-01 05:30 vulkan.mali.so -> mt6835/vulkan.mali.so
+lrw-r--r-- 1 root root        34 2022-01-01 05:30 arm.mali.platform-V1-ndk.so -> mt6835/arm.mali.platform-V1-ndk.so
+-rw-r--r-- 1 root root     72752 2022-01-01 05:30 libOpenCL.so
+lrw-r--r-- 1 root root        43 2022-01-01 05:30 libarm_gralloc_properties_sysprop.so -> mt6835/libarm_gralloc_properties_sysprop.so
+-rw-r--r-- 1 root root     66464 2022-01-01 05:30 libged.so
+-rw-r--r-- 1 root root    113536 2022-01-01 05:30 libgpu_aux.so
+-rw-r--r-- 1 root root    116728 2022-01-01 05:30 libgpud.so
+lrw-r--r-- 1 root root        28 2022-01-01 05:30 libgpudataproducer.so -> mt6835/libgpudataproducer.so
+-rw-r--r-- 1 root root     27896 2022-01-01 05:30 libgralloc_extra.so
+-rw-r--r-- 1 root root     14816 2022-01-01 05:30 libgralloc_metadata.so
+-rw-r--r-- 1 root root     31584 2022-01-01 05:30 libgralloctypes_mtk.so
+lrw-r--r-- 1 root root        40 2022-01-01 05:30 liblibarm_mali_config_sysprops.so -> mt6835/liblibarm_mali_config_sysprops.so
+lrw-r--r-- 1 root root        32 2022-01-01 05:30 libmtkcam_grallocutils.so -> mt6835/libmtkcam_grallocutils.so
+== vulkan features
+feature:reqGlEsVersion=0x30002
+feature:android.hardware.opengles.aep
+feature:android.hardware.vulkan.compute
+feature:android.hardware.vulkan.level=1
+feature:android.hardware.vulkan.version=4206592
+feature:android.software.opengles.deqp.level=132514561
+feature:android.software.vulkan.deqp.level=132514561
+== kconfig
+CONFIG_DRM=y
+CONFIG_DRM_GEM_SHMEM_HELPER=y
+# CONFIG_DRM_MALI_DISPLAY is not set
+# CONFIG_DRM_VGEM is not set
+# CONFIG_DRM_VKMS is not set
+# CONFIG_DRM_VMWGFX is not set
+# CONFIG_DRM_VIRTIO_GPU is not set
+CONFIG_DRM_MEDIATEK_PANEL=m
+CONFIG_DRM_MEDIATEK=m
+# CONFIG_DRM_MEDIATEK_HDMI is not set
+CONFIG_DRM_MEDIATEK_V2=y
+# CONFIG_DRM_PANFROST is not set
+CONFIG_SYNC_FILE=y
+# CONFIG_UDMABUF is not set
+CONFIG_DMABUF_HEAPS=y
+CONFIG_DMABUF_HEAPS_DEFERRED_FREE=y
+CONFIG_DMABUF_HEAPS_PAGE_POOL=y
+CONFIG_DMABUF_HEAPS_SYSTEM=m
+CONFIG_DMABUF_HEAPS_DEBUG=m
+# CONFIG_DMABUF_HEAPS_CMA is not set
+CONFIG_IOMMU_IO_PGTABLE=y
+CONFIG_IOMMU_IO_PGTABLE_LPAE=y
+# CONFIG_IOMMU_IO_PGTABLE_LPAE_SELFTEST is not set
+CONFIG_IOMMU_IO_PGTABLE_ARMV7S=y
+# CONFIG_IOMMU_IO_PGTABLE_ARMV7S_SELFTEST is not set
+# CONFIG_UNICODE_NORMALIZATION_SELFTEST is not set

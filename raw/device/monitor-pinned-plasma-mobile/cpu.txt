@@ -1,0 +1,151 @@
+== 1797626923
+31475 10.0 surfaceflinger
+31098  6.6 plasmashell
+31470  6.6 android.hardware.graphics.composer@3.1-service
+30728  0.0 kwin_wayland
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626928
+31098 83.3 plasmashell
+30728 56.6 kwin_wayland
+31470 43.3 android.hardware.graphics.composer@3.1-service
+31475 30.0 surfaceflinger
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626933
+31098 43.3 plasmashell
+30728 23.3 kwin_wayland
+31470 23.3 android.hardware.graphics.composer@3.1-service
+31475 13.3 surfaceflinger
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626937
+30728 50.0 kwin_wayland
+31470 36.6 android.hardware.graphics.composer@3.1-service
+31475 30.0 surfaceflinger
+31098 26.6 plasmashell
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626942
+30728 50.0 kwin_wayland
+31470 50.0 android.hardware.graphics.composer@3.1-service
+31098 40.0 plasmashell
+31475 36.6 surfaceflinger
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626947
+ 3677 67.7 firefox-esr
+31470 48.3 android.hardware.graphics.composer@3.1-service
+30728 45.1 kwin_wayland
+31098 38.7 plasmashell
+31475 29.0 surfaceflinger
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626952
+ 3677  212 firefox-esr
+30728 34.3 kwin_wayland
+31470 31.2 android.hardware.graphics.composer@3.1-service
+31475 21.8 surfaceflinger
+31098  3.1 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626957
+ 3677 54.8 firefox-esr
+31470 48.3 android.hardware.graphics.composer@3.1-service
+30728 45.1 kwin_wayland
+31475 35.4 surfaceflinger
+31098  3.2 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626961
+31470 45.1 android.hardware.graphics.composer@3.1-service
+ 3677 38.7 firefox-esr
+30728 38.7 kwin_wayland
+31475 35.4 surfaceflinger
+31098  3.2 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626966
+ 3677  150 firefox-esr
+30728 41.6 kwin_wayland
+31470 36.1 android.hardware.graphics.composer@3.1-service
+31475 27.7 surfaceflinger
+31098  2.7 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626971
+ 3677  130 firefox-esr
+30728 50.0 kwin_wayland
+31470 50.0 android.hardware.graphics.composer@3.1-service
+31475 30.0 surfaceflinger
+31098 10.0 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626976
+ 3677  150 firefox-esr
+30728 46.8 kwin_wayland
+31470 43.7 android.hardware.graphics.composer@3.1-service
+31475 31.2 surfaceflinger
+31098  6.2 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626981
+ 3677  154 firefox-esr
+30728 48.3 kwin_wayland
+31470 38.7 android.hardware.graphics.composer@3.1-service
+31475 35.4 surfaceflinger
+31098  6.4 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626986
+ 3677  150 firefox-esr
+30728 43.7 kwin_wayland
+31470 37.5 android.hardware.graphics.composer@3.1-service
+31475 28.1 surfaceflinger
+31098  3.1 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626991
+ 3677 87.0 firefox-esr
+30728 48.3 kwin_wayland
+31470 35.4 android.hardware.graphics.composer@3.1-service
+31475 29.0 surfaceflinger
+31098  6.4 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797626995
+ 3677  123 firefox-esr
+31470 50.0 android.hardware.graphics.composer@3.1-service
+30728 46.6 kwin_wayland
+31475 33.3 surfaceflinger
+31098  6.6 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797627000
+ 3677 96.6 firefox-esr
+30728 60.0 kwin_wayland
+31470 56.6 android.hardware.graphics.composer@3.1-service
+31475 40.0 surfaceflinger
+31098  6.6 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence
+== 1797627005
+ 3677  109 firefox-esr
+30728 51.6 kwin_wayland
+31470 29.0 android.hardware.graphics.composer@3.1-service
+31475 22.5 surfaceflinger
+31098  3.2 plasmashell
+ 3827  0.0 firefox-esr
+30727  0.0 kwin_wayland_wrapper
+ 5132  0.0 zygone-fence

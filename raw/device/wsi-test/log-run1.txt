@@ -1,0 +1,218 @@
+
+##### packages (11:56:15)
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Testing the available mirrors:
+[*] (10) https://packages-cf.termux.dev/apt/termux-main: ok
+[*] (1) https://linux.domainesia.com/applications/termux/termux-main: ok
+[*] (1) https://termux.niranjan.co/termux-main: ok
+[*] (1) https://mirror.bardia.tech/termux/termux-main: bad
+[*] (1) https://mirrors.saswata.cc/termux/termux-main: bad
+[*] (1) https://mirrors.ravidwivedi.in/termux/termux-main: ok
+[*] (1) https://mirror.textcord.xyz/termux/termux-main: ok
+[*] (1) https://mirrors.krnk.org/apt/termux/termux-main: ok
+[*] (1) https://mirror.rinarin.dev/termux/termux-main: ok
+[*] (1) https://mirror.jeonnam.school/termux/termux-main: ok
+[*] (1) https://mirrors.nguyenhoang.cloud/termux/termux-main: ok
+[*] (1) https://mirrors.cbrx.io/apt/termux/termux-main: ok
+[*] (1) https://tmx.xvx.my.id/apt/termux-main: ok
+[*] (1) https://mirror.albony.in/termux/termux-main: ok
+[*] (1) https://mirror.twds.com.tw/termux/termux-main: ok
+[*] (1) https://mirror.nevacloud.com/applications/termux/termux-main: ok
+[*] (1) https://mirror.meowsmp.net/termux/termux-main: bad
+[*] (1) https://mirror.freedif.org/termux/termux-main: ok
+[*] (1) https://mirrors.in.sahilister.net/termux/termux-main/: ok
+[*] (1) https://mirror.iscas.ac.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.sau.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.sdu.edu.cn/termux/termux-main: ok
+[*] (1) https://mirrors.aliyun.com/termux/termux-main: ok
+[*] (1) https://mirrors.cernet.edu.cn/termux/apt/termux-main: bad
+[*] (1) https://mirrors.cqupt.edu.cn/termux/termux-main: bad
+[*] (1) https://mirrors.sustech.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.bfsu.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.pku.edu.cn/termux/termux-main/: ok
+[*] (1) https://mirrors.hust.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.tuna.tsinghua.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirror.sjtu.edu.cn/termux/termux-main/: bad
+[*] (1) https://mirror.nyist.edu.cn/termux/apt/termux-main: ok
+[*] (1) https://mirrors.ustc.edu.cn/termux/termux-main: ok
+[*] (1) https://mirrors.zju.edu.cn/termux/apt/termux-main: bad
+[*] (1) https://mirrors.nju.edu.cn/termux/apt/termux-main: ok
+[*] (4) https://grimler.se/termux/termux-main: ok
+[*] (1) https://mirror.polido.pt/termux/termux-main: bad
+[*] (1) https://termux.3san.dev/termux/termux-main: bad
+[*] (1) https://mirrors.medzik.dev/termux/termux-main: bad
+[*] (1) https://mirror.accum.se/mirror/termux.dev/termux-main: ok
+[*] (1) https://mirror.mwt.me/termux/main: ok
+[*] (1) https://ro.mirror.flokinet.net/termux/termux-main: ok
+[*] (1) https://md.mirrors.hacktegic.com/termux/termux-main: bad
+[*] (1) https://is.mirror.flokinet.net/termux/termux-main: bad
+[*] (1) https://mirror.termux.dev/termux-main: bad
+[*] (1) https://termux.mentality.rip/termux-main: bad
+[*] (1) https://nl.mirror.flokinet.net/termux/termux-main: ok
+[*] (1) https://termux.cdn.lumito.net/termux-main: bad
+[*] (1) https://mirror.leitecastro.com/termux/termux-main: ok
+[*] (1) https://mirror.bouwhuis.network/termux/termux-main: ok
+[*] (1) https://termux.librehat.com/apt/termux-main: ok
+[*] (1) https://mirror.autkin.net/termux/termux-main: ok
+[*] (1) https://mirror.sunred.org/termux/termux-main: ok
+[*] (1) https://packages.termux.dev/apt/termux-main: ok
+[*] (1) https://ftp.agdsn.de/termux/termux-main: ok
+[*] (1) https://ftp.fau.de/termux/termux-main: ok
+[*] (1) https://mirrors.cfe.re/termux/termux-main: bad
+[*] (1) https://mirrors.de.sahilister.net/termux/termux-main: ok
+[*] (1) https://gnlug.org/pub/termux/termux-main: ok
+[*] (1) https://mirror.mwt.me/termux/main: ok
+[*] (1) https://mirror.quantum5.ca/termux/termux-main: ok
+[*] (1) https://mirrors.utermux.dev/termux/termux-main: ok
+[*] (1) https://plug-mirror.rcac.purdue.edu/termux/termux-main: ok
+[*] (1) https://mirror.vern.cc/termux/termux-main: bad
+[*] (1) https://dl.kcubeterm.com/termux-main: bad
+[*] (1) https://termux.danyael.xyz/termux/termux-main: ok
+[*] (1) https://mirror.csclub.uwaterloo.ca/termux/termux-main: ok
+[*] (1) https://mirror.fcix.net/termux/termux-main: ok
+[*] (1) https://mirrors.middlendian.com/termux/termux-main: ok
+[*] (1) https://repository.su/termux/termux-main/: ok
+[*] (1) http://mirror.mephi.ru/termux/termux-main: ok
+Picking mirror: (53) /data/data/com.termux/files/usr/etc/termux/mirrors/europe/mirrors.de.sahilister.net
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Get:1 https://mirrors.in2.sahilister.net/termux/termux-main stable InRelease [14.0 kB]
+Get:2 https://mirrors.in2.sahilister.net/termux/termux-main stable/main aarch64 Packages [594 kB]
+Fetched 608 kB in 4s (136 kB/s)
+Reading package lists...
+Building dependency tree...
+75 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+The following NEW packages will be installed:
+  x11-repo
+0 upgraded, 1 newly installed, 0 to remove and 75 not upgraded.
+Need to get 1204 B of archives.
+After this operation, 53.2 kB of additional disk space will be used.
+Get:1 https://mirrors.in2.sahilister.net/termux/termux-main stable/main aarch64 x11-repo all 8.4-1 [1204 B]
+Fetched 1204 B in 2s (671 B/s)
+Selecting previously unselected package x11-repo.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4470 files and directories currently installed.)
+Preparing to unpack .../x11-repo_8.4-1_all.deb ...
+Unpacking x11-repo (8.4-1) ...
+Setting up x11-repo (8.4-1) ...
+Downloading updated package list ...
+[33m0% [Working][0m[33m0% [Waiting for headers] [Waiting for headers][0m[33m                                              0% [Waiting for headers][0m                        Get:2 https://packages-cf.termux.dev/apt/termux-x11 x11 InRelease [14.0 kB]
+[33m0% [Connected to mirrors.in2.sahilister.net (82.180.146.159)] [2 InRelease 0 B/[0m[33m                                                                               0% [Connected to mirrors.in2.sahilister.net (82.180.146.159)][0m                                                             Hit:1 https://mirrors.in2.sahilister.net/termux/termux-main stable InRelease
+[33m                                                             0% [Working][0m[33m0% [Working][0m[33m0% [Waiting for headers][0m[33m21% [Waiting for headers][0m                         Get:3 https://packages-cf.termux.dev/apt/termux-x11 x11/main aarch64 Packages [238 kB]
+[33m21% [3 Packages 519 B/238 kB 0%][0m[33m82% [3 Packages 193 kB/238 kB 81%][0m[33m                                  97% [Working][0m[33m97% [3 Packages store 0 B][0m[33m                          100% [Working][0m              Fetched 252 kB in 4s (65.7 kB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 2%Reading package lists... 68%Reading package lists... 68%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+75 packages can be upgraded. Run 'apt list --upgradable' to see them.
+ok   clang
+ok   make
+ok   git
+ok   binutils
+ok   pkg-config
+ok   libxcb
+ok   libx11
+ok   libglvnd
+ok   vulkan-headers
+ok   libwayland
+ok   libwayland-protocols
+ok   shaderc
+ok   spirv-cross
+ok   libxkbcommon
+ok   libdrm
+ok   libva
+ok   termux-x11-nightly
+ok   vulkan-tools
+ok   vkmark
+ok   glmark2
+ok   mesa-demos
+
+##### source (12:07:22)
+Cloning into 'Mali_Termux-WSI'...
+7e24bbb 2026-12-07
+
+##### build (12:07:25)
+ok   make vulkan
+FAIL make egl
+wayland-scanner server-header src/mesa/src/egl/wayland/wayland-drm/wayland-drm.xml build/wayland/wayland-drm-server-protocol.h
+clang -O2 -Wall -fPIC --target=aarch64-linux-android29 -IAPI/EGL/Include -Ibuild/wayland -I/data/data/com.termux/files/usr/include -IAPI/Vulkan/Include -c API/EGL/Scripts/egl_x11_shim.c -o build/egl/egl_x11_shim.o
+API/EGL/Scripts/egl_x11_shim.c:36:10: fatal error: 'GLES2/gl2.h' file not found
+   36 | #include <GLES2/gl2.h>
+      |          ^~~~~~~~~~~~~
+1 error generated.
+make: *** [makefile:322: build/egl/egl_x11_shim.o] Error 1
+ok   make gles
+FAIL make gl
+clang -O2 -Wall -fPIC --target=aarch64-linux-android29 -IAPI/GL/Include -IAPI/GL/Scripts -IAPI/GLES/Scripts -IAPI/GLES/Include -IAPI/EGL/Include -IAPI/Vulkan/Include -Isrc/bcdec -I/data/data/com.termux/files/usr/include -Wno-unused-function -Wno-misleading-indentation -DGLX_SHIM_BUILD -c API/GL/Scripts/glx_shim.c -o build/gl/glx_shim.o
+clang++ -O2 -Wall -fPIC --target=aarch64-linux-android29 -std=c++17 -fvisibility=hidden -IAPI/GL/Include -Wno-unused-function -Wno-unused-variable -c API/GL/Scripts/gl_dt_bridge.cpp -o build/gl/gl_dt_bridge.o
+In file included from API/GL/Scripts/gl_dt_bridge.cpp:2:
+API/GL/Include/gl_desktop_texture.h:51:12: fatal error: 'GLES3/gl31.h' file not found
+   51 |   #include <GLES3/gl31.h>
+      |            ^~~~~~~~~~~~~~
+1 error generated.
+make: *** [makefile:339: build/gl/gl_dt_bridge.o] Error 1
+FAIL make gbm
+clang -O2 -Wall -fPIC --target=aarch64-linux-android29  -shared -Wl,-soname,libgbm.so.1 API/EGL/GBM/Scripts/libgbm_ahb.c -o build/libgbm.so.1 --target=aarch64-linux-android29 -Lbuild -ldl -lnativewindow
+API/EGL/GBM/Scripts/libgbm_ahb.c:3:10: fatal error: 'gbm.h' file not found
+    3 | #include <gbm.h>
+      |          ^~~~~~~
+1 error generated.
+make: *** [makefile:273: build/libgbm.so.1] Error 1
+-rwx------. 1 u0_a323 u0_a323 255992 Dec  7 12:07 build/libGLESv2.so
+-rwx------. 1 u0_a323 u0_a323 255992 Dec  7 12:07 build/libGLESv2.so.2
+-rwx------. 1 u0_a323 u0_a323 255992 Dec  7 12:07 build/libGLESv3.so
+-rwx------. 1 u0_a323 u0_a323 255992 Dec  7 12:07 build/libGLESv3.so.3
+-rwx------. 1 u0_a323 u0_a323 254800 Dec  7 12:07 build/libvulkan.so
+-rwx------. 1 u0_a323 u0_a323 254800 Dec  7 12:07 build/libvulkan.so.1
+
+##### x server (12:07:50)
+total 7
+drwxrwxrwt. 2 u0_a323 u0_a323 3452 Dec  7 12:07 .
+drwx------. 3 u0_a323 u0_a323 3452 Dec  7 12:07 ..
+srwxrwxrwx. 1 u0_a323 u0_a323    0 Dec  7 12:07 X1
+
+##### vulkaninfo (12:07:59)
+exit=1
+CANNOT LINK EXECUTABLE "vulkaninfo": cannot locate symbol "_ZNSt6__ndk113__hash_memoryEPKvm" referenced by "/data/data/com.termux/files/usr/bin/vulkaninfo"...
+
+##### vkcube (12:07:59)
+exit=0
+Selected GPU 0: Mali-G57 MC2, type: IntegratedGpu, apiVersion: 4206811 (1.3.219), driverVersion: 159387648 (38.1.0) 
+[vkdt] BC emulation disabled: missing /data/data/com.termux/files/home/wsi-test/Mali_Termux-WSI/API/Vulkan/bc_shaders/bc1_dec.spv
+
+##### vkmark (12:08:03)
+exit=1
+CANNOT LINK EXECUTABLE "vkmark": cannot locate symbol "_ZNSt6__ndk113__hash_memoryEPKvm" referenced by "/data/data/com.termux/files/usr/bin/vkmark"...
+
+##### glxinfo (12:08:03)
+exit=0
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :1
+
+
+##### eglinfo (12:08:03)
+exit=1
+Default display platform:
+eglinfo: eglInitialize failed
+
+
+##### glxgears (12:08:03)
+exit=1
+Error: couldn't get an RGB, Double-buffered visual
+
+##### glmark2 (12:08:03)
+exit=1
+Error: glXChooseFBConfig() failed
+Error: Error: Couldn't get GL visual config!
+Error: main: Could not initialize canvas
+
+##### glmark2-es2 (12:08:03)
+exit=1
+Error: eglGetDisplay() failed with error: 0x3000
+Error: main: Could not initialize canvas
+
+##### done (12:08:03)

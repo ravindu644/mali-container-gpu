@@ -1,0 +1,26 @@
+diff --git a/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Kbuild-mtk-custom-env b/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Kbuild-mtk-custom-env
+index fc7c05232..1bdad227c 100644
+--- a/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Kbuild-mtk-custom-env
++++ b/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Kbuild-mtk-custom-env
+@@ -66,6 +66,7 @@ ccflags-$(CONFIG_MALI_MTK_BRINGUP) += -DCONFIG_MALI_MTK_BRINGUP
+ ccflags-$(CONFIG_MALI_MTK_NO_THERMAL) += -DCONFIG_MALI_MTK_NO_THERMAL
+ ccflags-$(CONFIG_MALI_MTK_DUMMY_CM) += -DCONFIG_MALI_MTK_DUMMY_CM
+ ccflags-$(CONFIG_MALI_MTK_FENCE_DEBUG) += -DCONFIG_MALI_MTK_FENCE_DEBUG
++ccflags-$(CONFIG_MALI_DMA_FENCE) += -DCONFIG_MALI_DMA_FENCE
+ ccflags-$(CONFIG_MALI_MTK_TIMEOUT_RESET) += -DCONFIG_MALI_MTK_TIMEOUT_RESET
+ ccflags-$(CONFIG_MALI_MTK_KCPU_DEBUG) += -DCONFIG_MALI_MTK_KCPU_DEBUG
+ ccflags-$(CONFIG_MALI_MTK_KCPU_FENCE_WA) += -DCONFIG_MALI_MTK_KCPU_FENCE_WA
+diff --git a/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Makefile b/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Makefile
+index 188a65d76..a237455cd 100644
+--- a/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Makefile
++++ b/vendor/mediatek/kernel_modules/gpu/gpu_mali/mali_valhall/mali-r38p1/drivers/gpu/arm/midgard/Makefile
+@@ -153,6 +153,9 @@ ifeq ($(BUILD_RULE),OOT)
+         CONFIG_MALI_MTK_BRINGUP := n
+         CONFIG_MALI_MTK_DIAGNOSIS_MODE := y
+         CONFIG_MALI_MTK_GPU_FREQUENCY_TRACE := y
++        # Attach kbase's fences to the dma-bufs a job lists, so a reader in
++        # a container (Zygone, KWin) can wait for them: implicit sync.
++        CONFIG_MALI_DMA_FENCE := y
+     endif ## mt6835 ##
+ 
+ endif

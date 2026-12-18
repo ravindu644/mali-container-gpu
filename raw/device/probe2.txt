@@ -1,0 +1,41 @@
+== id
+uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+== gpuinfo
+Mali-G57 2 cores r0p1 0x9093
+== kbase version
+r38p1-01eac0 (UK version 11.38)
+A73A36CAC5A6DA2CB172CB0
+== compatible
+mediatek,mali
+arm,mali-valhall
+== core_mask
+Current core mask (JS0) : 0x5
+Current core mask (JS1) : 0x5
+Current core mask (JS2) : 0x5
+Available core mask : 0x5
+== power_policy
+[coarse_demand] always_on 
+== dmesg mali
+[738389.950024] audit: type=1400 audit(1796539723.481:358927): avc:  denied  { getattr } for  pid=17517 comm="ls" path="/sys/devices/platform/soc/13000000.mali/power_policy" dev="sysfs" ino=86590 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_mali_power_policy:s0 tclass=file permissive=0
+== drm version
+drm 1.1.0 20060810
+DRIVER=mediatek-drm
+OF_NAME=dispsys_config
+OF_FULLNAME=/soc/dispsys_config@14000000
+OF_COMPATIBLE_0=mediatek,mt6835-mmsys
+OF_COMPATIBLE_N=1
+MODALIAS=of:Ndispsys_configT(null)Cmediatek,mt6835-mmsys
+== render nodes
+total 0
+crw-rw---- 1 system system 226,   0 2026-11-27 22:35 card0
+== selinux
+Enforcing
+== debugfs mali
+ls: /sys/kernel/debug/mali0: No such file or directory
+== proc mali
+ls: /proc/mali: No such file or directory
+gpu_memory
+gpu_utilization
+logbuf_exception
+logbuf_regular
+== ged

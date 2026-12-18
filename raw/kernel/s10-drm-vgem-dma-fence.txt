@@ -1,0 +1,73 @@
+# Galaxy S10 5G (Exynos 9820), ExtremeKernel tree M62-backport, 19 December 2026.
+# Two commits by davliks, from Kernels-by-ravindu644/samsung_kernel_exynos9820_lineageos:
+#   f27843fe7 drm: skip primary card node registration for vgem
+#   0ada7619b drm/vgem: enable DRIVER_RENDER for renderD128 node
+# and these lines added to arch/arm64/configs/custom.config:
+
+# GPU for Linux desktops in containers (Zygone): Mali puts dma-buf fences on
+# its jobs, so a compositor never shows a picture the GPU is still drawing,
+# and vgem gives a render node (renderD128 only, no card0) for GBM users such
+# as KWin and Xwayland's glamor. No DRM display driver: the panel stays on fbdev.
+CONFIG_MALI_DMA_FENCE=y
+CONFIG_DRM=y
+CONFIG_DRM_VGEM=y
+# CONFIG_DRM_FBDEV_EMULATION is not set
+
+From 0ada7619bd784e5cdf49deb439a56efb70ed2724 Mon Sep 17 00:00:00 2001
+From: davliks <131991398+davliks@users.noreply.github.com>
+Date: Wed, 9 Dec 2026 04:43:17 +0300
+Subject: [PATCH 1/2] drm/vgem: enable DRIVER_RENDER for renderD128 node
+
+---
+ drivers/gpu/drm/vgem/vgem_drv.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/drivers/gpu/drm/vgem/vgem_drv.c b/drivers/gpu/drm/vgem/vgem_drv.c
+index a1f976270..5367510bb 100644
+--- a/drivers/gpu/drm/vgem/vgem_drv.c
++++ b/drivers/gpu/drm/vgem/vgem_drv.c
+@@ -405,7 +405,7 @@ static void vgem_release(struct drm_device *dev)
+ }
+ 
+ static struct drm_driver vgem_driver = {
+-	.driver_features		= DRIVER_GEM | DRIVER_PRIME,
++	.driver_features		= DRIVER_GEM | DRIVER_PRIME | DRIVER_RENDER,
+ 	.release			= vgem_release,
+ 	.open				= vgem_open,
+ 	.postclose			= vgem_postclose,
+-- 
+2.56.1
+
+
+From f27843fe7d48a2626809fb3eab10137072f7e76f Mon Sep 17 00:00:00 2001
+From: davliks <131991398+davliks@users.noreply.github.com>
+Date: Wed, 9 Dec 2026 04:45:36 +0300
+Subject: [PATCH 2/2] drm: skip primary card node registration for vgem
+
+Register primary minor only if driver name is not 'vgem'.
+---
+ drivers/gpu/drm/drm_drv.c | 8 +++++---
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+
+diff --git a/drivers/gpu/drm/drm_drv.c b/drivers/gpu/drm/drm_drv.c
+index 384a060aa..a43a59192 100644
+--- a/drivers/gpu/drm/drm_drv.c
++++ b/drivers/gpu/drm/drm_drv.c
+@@ -796,9 +796,11 @@ int drm_dev_register(struct drm_device *dev, unsigned long flags)
+ 	if (ret)
+ 		goto err_minors;
+ 
+-	ret = drm_minor_register(dev, DRM_MINOR_PRIMARY);
+-	if (ret)
+-		goto err_minors;
++	if (strcmp(driver->name, "vgem") != 0) {
++		ret = drm_minor_register(dev, DRM_MINOR_PRIMARY);
++		if (ret)
++			goto err_minors;
++	}
+ 
+ 	ret = create_compat_control_link(dev);
+ 	if (ret)
+-- 
+2.56.1
+

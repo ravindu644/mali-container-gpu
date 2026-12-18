@@ -1,0 +1,19 @@
+MESA: info: kbase: JM driver, uAPI version 11.38, page_size=4096
+MESA: info: kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+MESA: info: kbase: JM warm-up off (PANVK_KBASE_JM_WARMUP=0, _MS=2000; =1 = 2 s once per process as in 114)
+MESA: info: kbase: coherency mode 31 (none), shaderDeviceClock off (strict, PANVK_KBASE_STRICT_DEVICE_CLOCK=0 = 114), coherent pools off (PANVK_KBASE_COHERENT_POOLS=1 enables)
+MESA: info: kbase: timestamp calibration: 12999908 Hz, keeping cntfrq 13000000 Hz
+MESA: info: panvk: gpu_id 0x90930010 variant 0 arch v9 model Mali-G57 texture_features 0xf7fe03fe 0xc3fff7ff 0xbfe1ff9f 0x10c6
+MESA: warning: kbase: cannot open PANVK_KBASE_DRM_NODE=/dev/dri/renderD128: No such file or directory
+MESA: info: panvk: BC emulation on (native compressed mask 0xf7fe03fe)
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+Selected GPU 0: Mali-G57 MC2, type: IntegratedGpu
+MESA: info: kbase: JM driver, uAPI version 11.38, page_size=4096
+MESA: info: kbase: MediaTek JM atom layout (frame_nr), stride 64, probe event 0x1
+MESA: info: kbase: JM warm-up off (PANVK_KBASE_JM_WARMUP=0, _MS=2000; =1 = 2 s once per process as in 114)
+MESA: info: kbase: coherency mode 31 (none), shaderDeviceClock off (strict, PANVK_KBASE_STRICT_DEVICE_CLOCK=0 = 114), coherent pools off (PANVK_KBASE_COHERENT_POOLS=1 enables)
+MESA: info: kbase: timestamp calibration: 12999906 Hz, keeping cntfrq 13000000 Hz
+MESA: info: panvk: v9 tiler heaps 2 x 512 MiB (GROW_ON_GPF)
+MESA: info: kbase: mem_alloc via ALLOC
+MESA: info: kbase: mem_import via MEM_IMPORT (24 bytes)
+MESA: warning: kbase: dma-buf imports are not CPU-coherent; cleaning them before each submit (PANVK_KBASE_IMPORT_SYNC=0 disables)
