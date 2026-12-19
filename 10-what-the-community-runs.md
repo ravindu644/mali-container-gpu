@@ -149,7 +149,23 @@ XFCE through Zygone `main` (823173f), Android's UI up, Xwayland `-shm`. Seen ✅
   nothing on screen changed, so the floor stayed down, as it should.
 - The power HAL takes `setBoost(INTERACTION)` but `gpu_min_clock` does not move for it.
 
-For KDE on the GPU: ExtremeKernel needs `CONFIG_DRM`, `CONFIG_DRM_VGEM` and `CONFIG_MALI_DMA_FENCE`.
+Later the same night, on ExtremeKernel `f27843fe7` (`CONFIG_DRM`, render-only vgem by davliks' two commits,
+`CONFIG_MALI_DMA_FENCE`), seen ✅:
+
+- Zink's empty draws on Bifrost were the CPU cache: the S10 has no uncached heap, so every host-visible BO is
+  cached ION memory and the clean before each submit was off on v7. A small EGL test (`raw/device/zink-probe.c`)
+  lost 1 to 5 of 6 draws a run; with the clean, 0 in 10. Fixed in the fork, build 11 (`5c22007`): on by
+  default when no heap is uncached. glxgears on Zink in XFCE then draws right at 383 fps with
+  `LIBGL_KOPPER_DRI2=1`; without it the X11 window stays black (not looked into).
+- KWin 6.3.6 composites on Zink: "zink Vulkan 1.3(Mali-G76 MC12 (MESA_PANVK))", Plasma on the panel.
+  Dolphin drag 55.0 / 55.7 fps on the 60 Hz panel through Zygone's copy path.
+- Zygone copies there because Samsung's gralloc3 pads every RGB buffer (rows to 16, plus 256 bytes, plus 512
+  when the width is not a multiple of 128, to a page) and maps it at that size (`raw/s10-gralloc/`). The
+  fork's build 12 (`fdde9c0`) pads exported linear images that way with `PANVK_EXYNOS_GRALLOC_SIZE=1`: then
+  KWin's buffers go to the display without a copy, but at 43.8 / 44.4 fps, 64 % one refresh apart. Android
+  gave each buffer back about 26 ms after the next was handed over; Zygone waited 6 times in 481 frames, and
+  KWin's pool is unbounded (`eglswapchain.cpp` allocates when none is free). Cause not found; the S10 is back
+  on the copy path (the switch is not in its drop-in).
 
 ## Next steps, in order
 
